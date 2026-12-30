@@ -6,7 +6,7 @@ public class GameCenterButton : MonoBehaviour
 	{
 		if (!Social.localUser.authenticated)
 		{
-			DeviceUtility.showNativePopup("Game Center Disabled", "Sign in with the Game Center application to enable", "Ok");
+			DeviceUtility.showNativePopup("Game Center ناچالاکە", "بۆ چالاککردن لە ئەپی Game Center چوونەژوورەوە بکە", "Ok");
 		}
 	}
 }

@@ -52,7 +52,7 @@ public class CoinScreenSetup : MonoBehaviour
 		UILabel uILabel = NGUITools.AddWidget<UILabel>(base.gameObject);
 		uILabel.cachedTransform.parent = gameObject.transform;
 		uILabel.font = headerFont;
-		uILabel.text = "Coin Shop";
+		uILabel.text = "فرۆشگای دراو";
 		uILabel.color = new Color(0f, 0.2901961f, 0.5019608f, 1f);
 		uILabel.MakePixelPerfect();
 		if (DeviceInfo.isHighres)
@@ -82,7 +82,7 @@ public class CoinScreenSetup : MonoBehaviour
 		{
 			UILabel uILabel2 = NGUITools.AddWidget<UILabel>(base.gameObject);
 			uILabel2.font = headerFont;
-			uILabel2.text = "Earn Coins";
+			uILabel2.text = "دراو بەدەستبهێنە";
 			uILabel2.color = new Color(0f, 0.2901961f, 0.5019608f, 1f);
 			uILabel2.name = string.Format("{0:000}", num);
 			uILabel2.MakePixelPerfect();

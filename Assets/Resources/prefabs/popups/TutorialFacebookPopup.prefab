@@ -761,7 +761,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Play with friends!
+  mText: "لەگەڵ هاوڕێیان یاری بکە!"
   mMaxLineWidth: 165
   mEncoding: 0
   mMaxLineCount: 0
@@ -800,7 +800,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Don't be left behind!
+  mText: "مەهێڵە لە دواوە بمێنیتەوە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1460,7 +1460,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Get
+  mText: "وەربگرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1538,7 +1538,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: JOIN FRIENDS
+  mText: "بەشداری هاوڕێیان بە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1635,7 +1635,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: We'll  never  post  without  your  permission
+  mText: "بەبێ ڕەزامەندی تۆ هەرگیز شتێک بڵاو ناکەینەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

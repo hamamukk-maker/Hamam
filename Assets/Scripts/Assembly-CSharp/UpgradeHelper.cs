@@ -107,7 +107,7 @@ public class UpgradeHelper : MonoBehaviour
 			break;
 		}
 		case PowerupType.mysterybox:
-			amountLabel.text = "Opens immediately";
+			amountLabel.text = "دەستبەجێ دەکرێتەوە";
 			break;
 		default:
 			amountLabel.text = "You have: " + PlayerInfo.Instance.GetUpgradeAmount(type);

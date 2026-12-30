@@ -11,7 +11,7 @@ public class FriendHelperCrew : MonoBehaviour
 
 	private const int REWARD_MAX = 350;
 
-	private const string DUMMY_FRIEND_NAME = "Friend Bonus";
+	private const string DUMMY_FRIEND_NAME = "خەڵاتی هاوڕێ";
 
 	public GameObject collectButtonPrefab;
 
@@ -50,7 +50,7 @@ public class FriendHelperCrew : MonoBehaviour
 		{
 			friendBackground.alpha = 0.2f;
 		}
-		friendName.text = "Friend Bonus";
+		friendName.text = "خەڵاتی هاوڕێ";
 		friendPicture.material = new Material(Shader.Find("Unlit/Transparent Colored"));
 		friendPicture.material.mainTexture = dummyFriendImage;
 		_imageSet = true;
@@ -150,7 +150,7 @@ public class FriendHelperCrew : MonoBehaviour
 		}
 		else
 		{
-			Debug.Log("Collecting reward");
+			Debug.Log("خەڵات کۆدەکرێتەوە");
 			Missions.Instance.PlayerDidThis(Missions.MissionTarget.CollectCoinPouch);
 			SocialManager.instance.CollectFriendReward(_friend);
 			int num2 = UnityEngine.Random.Range(50, 350);
@@ -164,7 +164,7 @@ public class FriendHelperCrew : MonoBehaviour
 			UIScreenController.Instance.SpawnCollectText(component2.GetCoinPouchGlobalPosition(), num2.ToString());
 			PlayerInfo.Instance.SaveIfDirty();
 			SocialManager.instance.Save();
-			Flurry.LogEvent("Friend reward collect");
+			Flurry.LogEvent("کۆکردنەوەی خەڵاتی هاوڕێ");
 		}
 	}
 

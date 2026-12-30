@@ -2231,7 +2231,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Home
+  mText: "سەرەکی"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -2480,7 +2480,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 41
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: "COOL\nDEAL"
+  mText: "ئۆفەری\\nنایاب"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -2547,7 +2547,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Boosts
+  mText: "بەهێزکەرەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -2902,7 +2902,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 34
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: PLAY
+  mText: "یاری بکە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3034,7 +3034,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3113,7 +3113,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 1b6a4cc8c16b09942ad79600e692a560, type: 2}
-  mText: Getting leaderboard...
+  mText: "لیستی پێشەنگان بار دەکرێت..."
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3178,7 +3178,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 21
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Brag to friends you beat!
+  mText: "بەو هاوڕێیانەی تێپەڕاندتت هەڵبەزێنە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3328,7 +3328,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 29
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Brag
+  mText: "هەڵبەزێنە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3766,7 +3766,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 3
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Log in to compete with friends
+  mText: "بۆ ڕکابەری لەگەڵ هاوڕێیان چوونەژوورەوە بکە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3805,7 +3805,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: We  will  never  post  without  your  permission
+  mText: "بەبێ ڕەزامەندی تۆ هەرگیز شتێک بڵاو ناکەینەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3937,7 +3937,7 @@ MonoBehaviour:
   mPivot: 5
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Get
+  mText: "وەربگرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -4136,7 +4136,7 @@ MonoBehaviour:
   mPivot: 5
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Get
+  mText: "وەربگرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

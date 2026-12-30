@@ -911,7 +911,7 @@ MonoBehaviour:
   mSpacingX: 0
   mSpacingY: -3
   mAtlas: {fileID: 114724804207875695, guid: 44875b3542c83d948b188af692b618e3, type: 2}
-  mReplacement: {fileID: 0}
+  mReplacement: {fileID: 114724804207875695, guid: 74154e7a03062bda0697ee4c68bf722e, type: 2}
 --- !u!1001 &100100000
 Prefab:
   serializedVersion: 2

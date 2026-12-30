@@ -639,7 +639,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: middle
+  mText: "ناوەند"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -678,7 +678,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: bottom
+  mText: "خوارەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -802,7 +802,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: top
+  mText: "سەرەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1099,7 +1099,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: "line2a\u0003"
+  mText: "هێڵی 2"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

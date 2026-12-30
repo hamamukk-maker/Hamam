@@ -949,7 +949,7 @@ public class UIScreenController : MonoBehaviour
 			else if (slideIn.type == SlideInType.DoubleCoins)
 			{
 				So.Instance.playSound(slideInFanfare);
-				characterSlideIn.SetupSlideInUnlock("Double Coins");
+				characterSlideIn.SetupSlideInUnlock("دراوی دوو هێندە");
 			}
 			slideInActive = true;
 		}

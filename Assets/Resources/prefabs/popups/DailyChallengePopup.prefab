@@ -2167,7 +2167,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 22
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Daily Challenge
+  mText: "ئاستەنگی ڕۆژانە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3167,7 +3167,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Day 1
+  mText: "ڕۆژی 1"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3441,7 +3441,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Day 1
+  mText: "ڕۆژی 1"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3784,7 +3784,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Day 1
+  mText: "ڕۆژی 1"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -4156,7 +4156,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Day 1
+  mText: "ڕۆژی 1"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -4509,7 +4509,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Day 5+
+  mText: "ڕۆژی 5+"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -5118,7 +5118,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Super Mystery Box!
+  mText: "سندووقی نهێنیی سوپەر!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -5157,7 +5157,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Come back tomorrow for more!
+  mText: "سبەی بگەڕێوە بۆ زیاتر!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -5266,7 +5266,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 27
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: '[757272]S [757272]L [757272]I [757272]C [757272]K '
+  mText: '[757272]س[757272]ل[757272]ی[757272]ک'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -5305,7 +5305,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 29
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: '[3B3B3B]S [3B3B3B]L [3B3B3B]I [3B3B3B]C [3B3B3B]K '
+  mText: '[3B3B3B]س[3B3B3B]ل[3B3B3B]ی[3B3B3B]ک'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -5417,7 +5417,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 24
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Collect letters
+  mText: "پیتەکان کۆبکەرەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -5496,7 +5496,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 24
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 'Time: 00:00:00'
+  mText: "کات: 00:00:00"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -5672,7 +5672,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 25
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: NEXT CHALLENGE IN
+  mText: "ئاستەنگی داهاتوو لە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -5711,7 +5711,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 25
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 'Come back and win: '
+  mText: "بگەڕێوە و براوە بە: "
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0

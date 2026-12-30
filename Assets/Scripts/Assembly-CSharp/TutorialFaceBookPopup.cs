@@ -45,14 +45,14 @@ public class TutorialFaceBookPopup : CharacterPopup
 	private void OnEnable()
 	{
 		SetCharacter(Characters.CharacterType.tricky);
-		topTitle.text = "Play with Friends!";
-		subTitle.text = "Don't get left behind!";
-		line1Big.text = "DISCOVER who else is playing";
-		line1Small.text = "Join the Subway Surfers party!";
-		line2Big.text = "Have FUN with your buddies";
-		line2Small.text = "Surfing friends join your FRIEND list";
-		line3Big.text = "COMPETE with friends";
-		line3Small.text = "Who gets the HIGHEST SCORE?";
+		topTitle.text = "لەگەڵ هاوڕێیان یاری بکە!";
+		subTitle.text = "مەهێڵە لە دواوە بمێنیتەوە!";
+		line1Big.text = "بدۆزەوە کێی تر یاری دەکات";
+		line1Small.text = "بەشداری ئاهەنگی Subway Surfers بە!";
+		line2Big.text = "لەگەڵ هاوڕێیانت خۆش بگوزەرێنە";
+		line2Small.text = "هاوڕێ سەرفەرەکان دێنە لیستی هاوڕێیانتەوە";
+		line3Big.text = "لەگەڵ هاوڕێیان ڕکابەری بکە";
+		line3Small.text = "کێ بەرزترین خاڵ بەدەست دەهێنێت؟";
 		if (PlayerInfo.Instance.hasPayedOutFacebook)
 		{
 			topLabel.cachedTransform.localPosition = new Vector3(topLabel.cachedTransform.localPosition.x, 0.5f, topLabel.cachedTransform.localPosition.z);

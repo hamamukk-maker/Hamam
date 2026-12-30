@@ -116,7 +116,7 @@ public class DayHelper : MonoBehaviour
 			if (num2 >= 4 || ForceActive)
 			{
 				backgroundInactive.color = ActiveLastDayBackgroundColor;
-				dayLabel.text = "Today!";
+				dayLabel.text = "ئەمڕۆ!";
 				dayLabel.color = ActiveLastDayDayColor;
 				dayLabel.effectColor = ActiveLastDayDayShadowColor;
 				rewardLabel.color = ActiveLastDayDayColor;
@@ -144,7 +144,7 @@ public class DayHelper : MonoBehaviour
 			else
 			{
 				backgroundInactive.color = InactiveLastDayBackgroundColor;
-				dayLabel.text = "Day 5+";
+				dayLabel.text = "ڕۆژی 5+";
 				dayLabel.color = InactiveLastDayDayColor;
 				dayLabel.effectColor = InactiveLastDayDayShadowColor;
 				rewardLabel.effectColor = InactiveLastDayRewardShadowColor;
@@ -178,7 +178,7 @@ public class DayHelper : MonoBehaviour
 				divider.enabled = false;
 				backgroundActive.enabled = false;
 				backgroundInactive.enabled = true;
-				dayLabel.text = "Day " + (_dayIndex + 1);
+				dayLabel.text = "ڕۆژی " + (_dayIndex + 1);
 				dayLabel.color = InactiveDayColor;
 				dayLabel.effectColor = InactiveDayShadowColor;
 				rewardLabel.color = InactiveRewardColor;
@@ -190,7 +190,7 @@ public class DayHelper : MonoBehaviour
 				divider.enabled = false;
 				backgroundActive.enabled = false;
 				backgroundInactive.enabled = true;
-				dayLabel.text = "Day " + (_dayIndex + 1);
+				dayLabel.text = "ڕۆژی " + (_dayIndex + 1);
 				dayLabel.color = InactiveDayColor;
 				dayLabel.effectColor = InactiveDayShadowColor;
 				rewardLabel.color = InactiveRewardColor;

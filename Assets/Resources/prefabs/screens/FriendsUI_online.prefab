@@ -266,7 +266,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Friends (0)
+  mText: "هاوڕێیان (0)"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -305,7 +305,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: "Add friends through \nGame Center or Facebook"
+  mText: "هاوڕێ زیاد بکە لە ڕێگەی \\nGame Center یان فەیسبوکەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

@@ -35,7 +35,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 7500,
-				title = "Stack of Coins",
+				title = "کەپەی دراو",
 				iconName = "icon_coinPack_1"
 			}
 		},
@@ -44,7 +44,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 45000,
-				title = "Pile of Coins",
+				title = "کۆمەڵە دراو",
 				iconName = "icon_coinPack_2"
 			}
 		},
@@ -53,7 +53,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 180000,
-				title = "Bag of Coins",
+				title = "کیسەی دراو",
 				iconName = "icon_coinPack_3"
 			}
 		},
@@ -62,7 +62,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 500000,
-				title = "Chest of Coins",
+				title = "سندووقی دراو",
 				iconName = "icon_coinPack_4"
 			}
 		},
@@ -71,7 +71,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 1200000,
-				title = "Vault of Coins",
+				title = "گەنجینەی دراو",
 				iconName = "icon_coinPack_5"
 			}
 		},
@@ -80,7 +80,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 7500,
-				title = "Stack of Coins",
+				title = "کەپەی دراو",
 				iconName = "icon_coinPack_1_sale"
 			}
 		},
@@ -89,7 +89,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 45000,
-				title = "Pile of Coins",
+				title = "کۆمەڵە دراو",
 				iconName = "icon_coinPack_2_sale"
 			}
 		},
@@ -98,7 +98,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 180000,
-				title = "Bag of Coins",
+				title = "کیسەی دراو",
 				iconName = "icon_coinPack_3_sale"
 			}
 		},
@@ -107,7 +107,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 500000,
-				title = "Chest of Coins",
+				title = "سندووقی دراو",
 				iconName = "icon_coinPack_4_sale"
 			}
 		},
@@ -116,7 +116,7 @@ public class InAppData
 			new InAppProfile
 			{
 				amountOfCoins = 1200000,
-				title = "Vault of Coins",
+				title = "گەنجینەی دراو",
 				iconName = "icon_coinPack_5_sale"
 			}
 		},
@@ -124,8 +124,8 @@ public class InAppData
 			"com.kiloo.subways.doublecoins",
 			new InAppProfile
 			{
-				title = "Double Coins",
-				description = "Doubles all coin pickups",
+				title = "دراوی دوو هێندە",
+				description = "هەموو دراوەکان دوو هێندە دەکات",
 				iconName = "icon_doubleCoins"
 			}
 		},
@@ -133,8 +133,8 @@ public class InAppData
 			"com.kiloo.subways.doublecoinsdiscount",
 			new InAppProfile
 			{
-				title = "Double Coins",
-				description = "Doubles all coin pickups",
+				title = "دراوی دوو هێندە",
+				description = "هەموو دراوەکان دوو هێندە دەکات",
 				iconName = "icon_doubleCoins_sale"
 			}
 		}

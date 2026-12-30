@@ -1503,7 +1503,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Daily Challenge
+  mText: "ئاستەنگی ڕۆژانە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1667,7 +1667,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 5
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: NEXT CHALLENGE IN
+  mText: "ئاستەنگی داهاتوو لە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -1706,7 +1706,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 5
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 'Come back and win:'
+  mText: "بگەڕێوە و براوە بە:"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -2500,7 +2500,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Home
+  mText: "سەرەکی"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -2705,7 +2705,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Settings
+  mText: "ڕێکخستنەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3021,7 +3021,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 14
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: RESUME
+  mText: "بەردەوام بە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3127,7 +3127,7 @@ MonoBehaviour:
   mPivot: 6
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: "Missions\u0003"
+  mText: "ئەرکەکان\\u0003"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3256,7 +3256,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Mission 1 text should make sure that two lines fit.
+  mText: "دەقی ئەرکی 1 دەبێت لە دوو هێڵدا جێی بێتەوە."
   mMaxLineWidth: 244
   mEncoding: 0
   mMaxLineCount: 0
@@ -3424,7 +3424,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Mission 2 text is long and dasdasdk
+  mText: "دەقی ئەرکی 2 درێژە و dasdasdk"
   mMaxLineWidth: 244
   mEncoding: 0
   mMaxLineCount: 0
@@ -3592,7 +3592,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Mission 3 text is pretty long fajsdfosadf
+  mText: "دەقی ئەرکی 3 تۆزێک درێژە fajsdfosadf"
   mMaxLineWidth: 244
   mEncoding: 0
   mMaxLineCount: 0
@@ -3792,7 +3792,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 38
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: 33 % DONE
+  mText: "33 % تەواو بوو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -3939,7 +3939,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: '[757272]S [757272]L [757272]I [757272]C [757272]K '
+  mText: '[757272]س[757272]ل[757272]ی[757272]ک'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -3978,7 +3978,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: '[3B3B3B]S [3B3B3B]L [3B3B3B]I [3B3B3B]C [3B3B3B]K '
+  mText: '[3B3B3B]س[3B3B3B]ل[3B3B3B]ی[3B3B3B]ک'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -4090,7 +4090,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Collect Letters
+  mText: "پیتەکان کۆبکەرەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -4169,7 +4169,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 'Time: 00:00:00'
+  mText: "کات: 00:00:00"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

@@ -881,7 +881,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: "Settings\u0003"
+  mText: "ڕێکخستنەکان\\u0003"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -1047,7 +1047,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Affects all sounds and music
+  mText: "کاریگەری لەسەر هەموو دەنگ و موزیک هەیە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -1200,7 +1200,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: "Sound ON\u0003"
+  mText: "دەنگ: کراوە\\u0003"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1334,7 +1334,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Instant brag to your friends
+  mText: "دەستبەجێ بۆ هاوڕێیانت هەڵبەزێنە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -1487,7 +1487,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Auto Message ON
+  mText: "پەیامی خۆکار: کراوە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -1604,7 +1604,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Share a link to Subway Surfers
+  mText: "لینکی Subway Surfers هاوبەش بکە"
   mMaxLineWidth: 118
   mEncoding: 1
   mMaxLineCount: 0
@@ -1729,7 +1729,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Invite Friends
+  mText: "بانگهێشتکردنی هاوڕێیان"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -1846,7 +1846,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Global leaderboard
+  mText: "لیستی پێشەنگانی جیهانی"
   mMaxLineWidth: 145
   mEncoding: 1
   mMaxLineCount: 0
@@ -1971,7 +1971,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Check your stats
+  mText: "ئامارەکانت بپشکنە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0

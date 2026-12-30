@@ -38,13 +38,13 @@ public class TutorialMissionPopup : CharacterPopup
 		topTitle.text = "Get";
 		middleTitle.text = "Higher";
 		bottomTitle.text = "Scores!";
-		line1Big.text = "Complete a MISSION SET";
-		line1Small.text = "Finish 3 MISSIONS to increase Multiplier";
-		line2Big.text = "Get higher SCORE Multiplier!";
-		line2Small.text = "All the way to SCORE x30!";
-		line3Big.text = "Dominate the LEADERBOARD";
+		line1Big.text = "کۆمەڵەیەکی ئەرکەکان تەواو بکە";
+		line1Small.text = "3 ئەرک تەواو بکە بۆ زیادکردنی زۆرکەر";
+		line2Big.text = "زۆرکەری خاڵی بەرزتر وەربگرە!";
+		line2Small.text = "هەموو ڕێگاکە بۆ خاڵی x30!";
+		line3Big.text = "بەسەر لیستی پێشەنگاندا زاڵبە";
 		line3Small.text = "Score x Multiplier = HIGHSCORE";
-		buttonText.text = "Show Missions";
+		buttonText.text = "ئەرکەکان پیشان بدە";
 	}
 
 	private void OkClicked()

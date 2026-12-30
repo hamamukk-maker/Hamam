@@ -35,16 +35,16 @@ public class TutorialEndGameMissionPopup : CharacterPopup
 	private void OnEnable()
 	{
 		SetCharacter(Characters.CharacterType.lucy);
-		topTitle.text = "Yay! You";
-		bottomTitle.text = "got x30!";
+		topTitle.text = "یەەی! تۆ";
+		bottomTitle.text = "گەیشت بە x30!";
 		subTitle.text = "Get ready for NEW\nmission challenges!";
-		line1Big.text = "New Missions unlocked!";
-		line1Small.text = "Extreme CHALLENGES to master";
-		line2Big.text = "Do you have what it takes?";
-		line2Small.text = "Complete 3 missions to GET REWARD";
-		line3Big.text = "Get SUPER MYSTERY BOX!";
+		line1Big.text = "ئەرکی نوێ کرانەوە!";
+		line1Small.text = "ئاستەنگی سەخت بۆ تێپەڕاندن";
+		line2Big.text = "ئەوەت پێ دەکرێت؟";
+		line2Small.text = "3 ئەرک تەواو بکە بۆ وەرگرتنی خەڵات";
+		line3Big.text = "سندووقی نهێنیی سوپەر وەربگرە!";
 		line3Small.text = "More ITEMS = bigger COIN WINS!";
-		buttonText.text = "Show Missions";
+		buttonText.text = "ئەرکەکان پیشان بدە";
 	}
 
 	private void OkClicked()

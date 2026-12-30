@@ -1683,7 +1683,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Mission Complete
+  mText: "ئەرک تەواو بوو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1722,7 +1722,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 5 hoverbaords without dying
+  mText: "5 هۆڤەربۆرد بەبێ مردن"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -2035,7 +2035,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: Double coins
+  mText: "دراوی دوو هێندە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -2074,7 +2074,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: You unlocked
+  mText: "تۆ بەدەستت هێنا:"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -2166,7 +2166,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 9
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: '[EECC32]S [FFFFFF]C [FFFFFF]O [FFFFFF]R [FFFFFF]E '
+  mText: '[EECC32]خ[FFFFFF]ا[FFFFFF]ڵ'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -2220,7 +2220,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: '[494949]S [494949]C [494949]O [494949]R [494949]E '
+  mText: '[494949]خ[494949]ا[494949]ڵ'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -2488,7 +2488,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: "Mission Set \u0003\ncomplete"
+  mText: "کۆمەڵەی ئەرکەکان\nتەواو بوو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 2

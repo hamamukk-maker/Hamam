@@ -651,7 +651,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Join Friends!
+  mText: "لەگەڵ هاوڕێیان بەشداربە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -690,7 +690,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: We  will  never  post  without  your  permission
+  mText: "بەبێ ڕەزامەندی تۆ هەرگیز شتێک بڵاو ناکەینەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -795,7 +795,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Earn Friend BONUS!
+  mText: "خەڵاتی هاوڕێ بەدەستبهێنە!"
   mMaxLineWidth: 218
   mEncoding: 0
   mMaxLineCount: 0
@@ -886,7 +886,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: COMPETE with FRIENDS!
+  mText: "لەگەڵ هاوڕێیان ڕکابەری بکە!"
   mMaxLineWidth: 218
   mEncoding: 0
   mMaxLineCount: 0
@@ -977,7 +977,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Get FREE Coins now!
+  mText: "ئێستا دراوی خۆڕایی وەربگرە!"
   mMaxLineWidth: 218
   mEncoding: 0
   mMaxLineCount: 0
@@ -1164,7 +1164,7 @@ MonoBehaviour:
   mPivot: 5
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Get
+  mText: "وەربگرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1254,7 +1254,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Connect
+  mText: "پەیوەندی"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1556,7 +1556,7 @@ MonoBehaviour:
   mPivot: 5
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Get
+  mText: "وەربگرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1675,7 +1675,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Log in
+  mText: "چوونەژوورەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

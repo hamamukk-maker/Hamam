@@ -603,7 +603,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Hoverboard
+  mText: "هۆڤەربۆرد"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -875,7 +875,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Protect yourself from crashing for 30 seconds.
+  mText: "بۆ ماوەی 30 چرکە خۆت لە پێکدادان بپارێزە."
   mMaxLineWidth: 222
   mEncoding: 0
   mMaxLineCount: 2
@@ -914,7 +914,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Double tap to activate when running.
+  mText: "لە کاتی ڕاکردندا دوو جار لێبدە بۆ چالاککردن."
   mMaxLineWidth: 222
   mEncoding: 0
   mMaxLineCount: 2

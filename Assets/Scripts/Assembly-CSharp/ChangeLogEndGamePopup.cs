@@ -35,16 +35,16 @@ public class ChangeLogEndGamePopup : CharacterPopup
 	private void OnEnable()
 	{
 		SetCharacter(Characters.CharacterType.lucy);
-		topTitle.text = "Yo Elite";
-		bottomTitle.text = "Surfer!";
+		topTitle.text = "ئەی ئێلیت";
+		bottomTitle.text = "سەرفەر!";
 		subTitle.text = "More MISSIONS!\nNew CHARACTERS!";
-		line1Big.text = "New Missions added!";
-		line1Small.text = "Totally NEW CHALLENGES to master";
+		line1Big.text = "ئەرکی نوێ زیاد کران!";
+		line1Small.text = "ئاستەنگی تەواو نوێ بۆ تێپەڕاندن";
 		line2Big.text = "5 awesome CHARACTERS";
 		line2Small.text = "Meet TASHA, ZOE, BRODY + more";
-		line3Big.text = "New SUPER MYSTERY BOX!";
-		line3Small.text = "More ITEMS + bigger COIN WINS!";
-		buttonText.text = "Show Missions";
+		line3Big.text = "سندووقی نهێنیی سوپەری نوێ!";
+		line3Small.text = "شتومەکی زیاتر + براوەی دراوی گەورەتر!";
+		buttonText.text = "ئەرکەکان پیشان بدە";
 	}
 
 	private void OkClicked()

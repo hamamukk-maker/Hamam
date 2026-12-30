@@ -16,7 +16,7 @@ public class UIDailyTimerLabel : MonoBehaviour
 		}
 		if (PlayerInfo.Instance.isDailyWordComplete())
 		{
-			label.text = "Next Challenge in";
+			label.text = "ئاستەنگی داهاتوو لە";
 		}
 		else
 		{

@@ -531,7 +531,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 28
   mFont: {fileID: 114724804207875695, guid: 1b6a4cc8c16b09942ad79600e692a560, type: 2}
-  mText: open
+  mText: "کردنەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -775,7 +775,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 21
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: View Prizes
+  mText: "خەڵاتەکان ببینە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -925,7 +925,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 21
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: View Prizes
+  mText: "خەڵاتەکان ببینە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1176,7 +1176,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 25
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: NEW TROPHY!
+  mText: "جامی نوێ!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

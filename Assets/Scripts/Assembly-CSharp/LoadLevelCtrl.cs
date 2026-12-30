@@ -48,10 +48,10 @@ public class LoadLevelCtrl : MonoBehaviour
 
 	private string[] tipArray = new string[33]
 	{
-		"Stay on top of trains\nto get a better view\nof what's coming!", "Swipe down in air\nto cancel jumps and\nmaster the Super Sneakers!", "Pick up the 2X Multiplier\nto double the score you earn!", "Jump barriers, dodge trains\n- and don't let\nthe Inspector catch you!", "Surf the trains\nas far as possible\nto set a new highscore!", "Get the Double Coins Booster\nto increase every coin pickup!", "Find your favorite\ncharacters in the Shop!", "Complete Daily Challenges\neach day and\nincrease your reward!", "Upgrade your preferred\npowerups in the Shop\nto make them last longer!", "Brag to your friends\nwhen you beat their high score!",
-		"Join your friends on Facebook\nand show off your skills!", "Complete missions\nto increase your Multiplier\nup to x30!", "Reached Multiplier 30?\nComplete extra missions\nfor Super Mystery Boxes!", "Earn coins for your friends\nby making multiple runs!", "Go to the Friends screen\nto get coin bonuses\nfrom your friends!", "Switch lanes in mid-air\nto dodge trains\nat the last minute!", "Double tap the screen\nto grab a Hoverboard!", "Use Hoverboards\nto avoid crashing!", "Discover secret Trophies\nin Mystery Boxes!", "Reach the top of\nthe leaderboard by\nincreasing your Multiplier!",
-		"Open Mystery Boxes\n- go for the Jackpot!", "Catch those letters\nto complete the Daily Challenge!", "Surf the trains\nfor a better view!", "Put on your\npaint powered Jetpack\nto glide with style!", "The 2X Multiplier\ndoubles your Multiplier\ntemporarily!", "Skip Missions in the Shop!", "Use the bouncy\nSuper Sneakers\nto jump over trains!", "Swipe down in mid-air\nto master the Super Sneakers!", "Use Headstarts\nfor a helping hand!", "Unlock Tricky\nby collecting specific\nCharacter Tokens!",
-		"Unlock Fresh\nby collecting specific\nCharacter Tokens!", "Unlock Spike\nby collecting specific\nCharacter Tokens!", "Unlock Yutani\nby collecting specific\nCharacter Tokens!"
+		"لەسەر شەمەندەفەرەکان بمێنەوە\\nبۆ دیمەنێکی باشتر\\nلەوەی دێت!", "لە هەوادا بەرەو خوارەوە خشێنە\\nبۆ هەڵوەشاندنەوەی بازدان\\nو بەکارهێنانی پێڵاوی بەهێز!", "زۆرکەری 2 هێندە وەربگرە\\nبۆ دوو هێندەکردنی ئەو خاڵەی بەدەستی دەهێنیت!", "بەسەر بەربەستەکانەوە بازبدە، لە شەمەندەفەر دووربکەوە\\n- و مەهێڵە\\nپشکنەر تۆ بگرێت!", "بەسەر شەمەندەفەرەکانەوە بڕۆ\\nتا دەتوانیت دوور\\nبۆ تۆمارکردنی خاڵی بەرزی نوێ!", "بەهێزکەری دراوی دوو هێندە وەربگرە\\nبۆ زیادکردنی هەموو دراوێک!", "کارەکتەرە دڵخوازەکانت بدۆزەوە\\nلە فرۆشگادا!", "هەموو ڕۆژێک ئاستەنگی ڕۆژانە تەواو بکە\\nو خەڵاتەکەت زیاد بکە!", "بەهێزکەرە دڵخوازەکانت لە فرۆشگا\\nبەرز بکەرەوە\\nتا درێژتر بمێننەوە!", "بە هاوڕێیانت هەڵبەزێنە\\nکاتێک خاڵی بەرزتریان تێپەڕاند!",
+		"لەگەڵ هاوڕێیانت لە فەیسبوک بەشداربە\\nو لێهاتووییت پیشان بدە!", "ئەرکەکان تەواو بکە\\nبۆ زیادکردنی زۆرکەر\\nتا x30!", "گەیشتیتە زۆرکەری 30؟\\nئەرکی زیاتر تەواو بکە\\nبۆ سندووقی نهێنیی سوپەر!", "بۆ هاوڕێیانت دراو بەدەستبهێنە\\nبە چەند ڕاکردنێک!", "بچۆ بۆ شاشەی هاوڕێیان\\nبۆ وەرگرتنی خەڵاتی دراو\\nلە هاوڕێیانتەوە!", "لە ناوەڕاستی هەوادا ڕێڕەو بگۆڕە\\nبۆ دوورکەوتنەوە لە شەمەندەفەر\\nلە کاتی کۆتاییدا!", "دوو جار لەسەر شاشەکە لێبدە\\nبۆ وەرگرتنی هۆڤەربۆرد!", "هۆڤەربۆردەکان بەکاربهێنە\\nبۆ دوورکەوتنەوە لە پێکدادان!", "جامە نهێنییەکان بدۆزەوە\\nلە سندووقە نهێنییەکاندا!", "بگە بە سەرەوەی\\nلیستی پێشەنگان\\nبە زیادکردنی زۆرکەرت!",
+		"سندووقە نهێنییەکان بکەرەوە\\n- بۆ خەڵاتی گەورە هەوڵبدە!", "ئەو پیتانە بگرە\\nبۆ تەواوکردنی ئاستەنگی ڕۆژانە!", "بەسەر شەمەندەفەرەکانەوە بڕۆ\\nبۆ دیمەنێکی باشتر!", "جێتپاکە ڕەنگاوییەکەت لەبەر بکە\\nبۆ فڕین بە شێوازێکی جوان!", "زۆرکەری 2 هێندە\\nبە کاتی زۆرکەرت\\nدوو هێندە دەکات!", "ئەرکەکان لە فرۆشگا تێپەڕێنە!", "پێڵاوی بەهێزی بازدەر بەکاربهێنە\\nبۆ بازدان بەسەر\\nشەمەندەفەردا!", "لە ناوەڕاستی هەوادا بەرەو خوارەوە خشێنە\\nبۆ بەکارهێنانی پێڵاوی بەهێز!", "پێشدەستپێکەکان بەکاربهێنە\\nبۆ یارمەتیدانت!", "تریکی بەدەستبهێنە\\nبە کۆکردنەوەی تۆکنی\\n دیاریکراوی کارەکتەر!",
+		"فرێش بەدەستبهێنە\\nبە کۆکردنەوەی تۆکنی\\n دیاریکراوی کارەکتەر!", "سپایک بەدەستبهێنە\\nبە کۆکردنەوەی تۆکنی\\n دیاریکراوی کارەکتەر!", "یوتانی بەدەستبهێنە\\nبە کۆکردنەوەی تۆکنی\\n دیاریکراوی کارەکتەر!"
 	};
 
 	private float progress;
@@ -116,7 +116,7 @@ public class LoadLevelCtrl : MonoBehaviour
 		notebook.transform.localScale = Vector3.one;
 		notebook.transform.localPosition = tipLabel.cachedTransform.localPosition - new Vector3(0f, 400f, 0f);
 		notebook.GetComponent<UIPanel>().widgetsAreStatic = false;
-		titleTipLabel.text = "Here's a tip!";
+		titleTipLabel.text = "ئامۆژگارییەکت بۆ هەیە!";
 		tipLabel.text = GetTip();
 		notebook.GetComponent<UIPanel>().BroadcastMessage("CreatePanel", SendMessageOptions.DontRequireReceiver);
 		tipLabel.panel.Refresh();

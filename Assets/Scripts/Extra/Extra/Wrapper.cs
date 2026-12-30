@@ -24,18 +24,7 @@ namespace Extra
 
 		public static int GetLanguageIndex()
 		{
-			try
-			{
-				if (mLanguage < 0)
-				{
-					mLanguage = DoJavaCallReturnInt(CLASS_LANGUAGE, METHOD_GET_LANGUAGE);
-				}
-				return mLanguage;
-			}
-			catch (Exception)
-			{
-				return 0;
-			}
+			return 1; // کۆردی سۆرانی
 		}
 
 		public static void MoveOffscreen(GameObject inObject)
@@ -157,10 +146,6 @@ namespace Extra
 		{
 			try
 			{
-				if (GetLanguageIndex() <= 0)
-				{
-					return;
-				}
 				Dictionary<Missions.MissionType, MissionTemplate> dictionary = new Dictionary<Missions.MissionType, MissionTemplate>();
 				foreach (KeyValuePair<Missions.MissionType, MissionTemplate> missionTemplate in Missions.missionTemplates)
 				{
@@ -208,18 +193,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Sehen Sie Ihre Sammlung im Trophaenmenu";
-			case 2:
-				return "Vea su coleccion en el menu de trofeos";
-			case 3:
-				return "Voir votre collection dans le menu trophee";
-			case 4:
-				return "Guarda la tua collezione nel menu trofeo";
-			case 5:
-				return "Veja a sua colecao no menu do trofeu";
-			default:
-				return "See your collection in the trophy menu";
+				default:
+					return "کۆکراوەکەت لە لیستی جامەکاندا ببینە";
 			}
 		}
 
@@ -227,18 +202,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return " Munzen";
-			case 2:
-				return " Monedas";
-			case 3:
-				return " Pieces";
-			case 4:
-				return " Monete";
-			case 5:
-				return " Moedas";
-			default:
-				return " Coins";
+				default:
+					return " دراو";
 			}
 		}
 
@@ -246,18 +211,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Sammle {0} mehr, um {1} zu entsperren";
-			case 2:
-				return "Recoge {0} más para desbloquear {1}";
-			case 3:
-				return "Collectez {0} autres pour debloquer {1}";
-			case 4:
-				return "Raccogli altri {0} per sbloccare {1}";
-			case 5:
-				return "Colete mais {0} para desbloquear {1}";
-			default:
-				return "Collect {0} more to unlock {1}";
+				default:
+					return "{0} دراوی تریش کۆبکەرەوە بۆ کردنەوەی {1}";
 			}
 		}
 
@@ -265,18 +220,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Gekauft ";
-			case 2:
-				return "Desbloqueaste ";
-			case 3:
-				return "Deverrouille ";
-			case 4:
-				return "Hai sbloccato ";
-			case 5:
-				return "Desbloqueado ";
-			default:
-				return "You Unlocked ";
+				default:
+					return "تۆ بەدەستت هێنا: ";
 			}
 		}
 
@@ -284,18 +229,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Nicht genug Münzen!";
-			case 2:
-				return "¡No hay suficientes monedas!";
-			case 3:
-				return "Pas assez de pièces!";
-			case 4:
-				return "Non abbastanza monete!";
-			case 5:
-				return "Não há moedas suficientes!";
-			default:
-				return "Not enough coins!";
+				default:
+					return "دراوەکانت بەس نییە!";
 			}
 		}
 
@@ -303,18 +238,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Sie benötigen {0} weitere Münzen, um Ihren Kauf zu vervollständigen!";
-			case 2:
-				return "¡Necesita {0} monedas más para completar su compra!";
-			case 3:
-				return "Vous avez besoin de {0} pièces supplémentaires pour compléter votre achat!";
-			case 4:
-				return "Hai bisogno di {0} monete per completare l'acquisto!";
-			case 5:
-				return "Você precisa de mais {0} moedas para completar sua compra!";
-			default:
-				return "You need {0} more Coins to complete your purchase!";
+				default:
+					return "بۆ تەواوکردنی کڕینەکەت پێویستت بە {0} دراوی تریشە!";
 			}
 		}
 
@@ -322,18 +247,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Bist du sicher, dass du das Spiel beenden willst?";
-			case 2:
-				return "¿Está seguro que quiere salir del juego?";
-			case 3:
-				return "Êtes-vous sûr de vouloir quitter le jeu?";
-			case 4:
-				return "Sei sicuro di voler lasciare il gioco?";
-			case 5:
-				return "Tem certeza de que deseja sair do jogo?";
-			default:
-				return "Are you sure you want to quit the game?";
+				default:
+					return "دڵنیایت دەتەوێت لە یارییەکە بچیتە دەرەوە؟";
 			}
 		}
 
@@ -341,18 +256,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Verlassen";
-			case 2:
-				return "Dejar";
-			case 3:
-				return "Quitter";
-			case 4:
-				return "Smettere";
-			case 5:
-				return "Sair";
-			default:
-				return "Quit";
+				default:
+					return "دەرچوون";
 			}
 		}
 
@@ -360,18 +265,8 @@ namespace Extra
 		{
 			switch (GetLanguageIndex())
 			{
-			case 1:
-				return "Rückkehr";
-			case 2:
-				return "Regreso";
-			case 3:
-				return "Retour";
-			case 4:
-				return "Ritorno";
-			case 5:
-				return "Retorna";
-			default:
-				return "Return";
+				default:
+					return "گەڕانەوە";
 			}
 		}
 

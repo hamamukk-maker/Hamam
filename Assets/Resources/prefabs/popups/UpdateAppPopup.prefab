@@ -551,7 +551,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Update
+  mText: "نوێکردنەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -590,7 +590,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: the
+  mText: "ئەو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -629,7 +629,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: App!
+  mText: "ئەپ!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -668,7 +668,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: "*line1\n*line2\n*line 3 is very long and will break a line\n*line4\n*line5"
+  mText: "*هێڵی 1\\n*هێڵی 2\\n*هێڵی 3 زۆر درێژە و دەشکێت\\n*هێڵی 4\\n*هێڵی 5"
   mMaxLineWidth: 234
   mEncoding: 0
   mMaxLineCount: 0
@@ -804,7 +804,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Download Update
+  mText: "نوێکردنەوە داگرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

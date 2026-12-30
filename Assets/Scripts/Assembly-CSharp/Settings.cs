@@ -36,7 +36,7 @@ public class Settings : MonoBehaviour
 		{
 			if (!value && !PlayerPrefs.HasKey("OPTION_AUTOMESSAGE"))
 			{
-				Flurry.LogEvent("AutoBrag turned off");
+				Flurry.LogEvent("خۆبڵاوکردنەوە کوژراوە");
 			}
 			_optionAutoMessage = value;
 			PlayerPrefs.SetInt("OPTION_AUTOMESSAGE", _optionAutoMessage ? 1 : 0);
@@ -71,7 +71,7 @@ public class Settings : MonoBehaviour
 			{
 				if (!PlayerPrefs.HasKey("OPTION_SEASON"))
 				{
-					Flurry.LogEvent("Season turned off");
+					Flurry.LogEvent("وەرز کوژراوە");
 				}
 				ThemeManager.Instance.Theme = Theme.NORMAL;
 			}

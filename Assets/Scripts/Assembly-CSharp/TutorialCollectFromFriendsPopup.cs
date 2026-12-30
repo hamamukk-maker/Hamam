@@ -36,15 +36,15 @@ public class TutorialCollectFromFriendsPopup : CharacterPopup
 	{
 		SetCharacter(Characters.CharacterType.slick);
 		topTitle.text = "Friends";
-		bottomTitle.text = "Are Gold!";
+		bottomTitle.text = "زێڕینن!";
 		subTitle.text = "Get COINS when\nyour friends play !";
-		line1Big.text = "HOW does it work?";
+		line1Big.text = "چۆن کار دەکات؟";
 		line1Small.text = "Friend does 50 runs = COIN BAG";
-		line2Big.text = "What's inside the BAG?";
-		line2Small.text = "Up to 350 COINS in each!";
-		line3Big.text = "Get COINS right now!";
-		line3Small.text = "There's a BONUS waiting for you!";
-		buttonText.text = "Collect Coins!";
+		line2Big.text = "لە ناو کیسەکەدا چی هەیە؟";
+		line2Small.text = "تا 350 دراو لە هەر یەکێکیاندا!";
+		line3Big.text = "ئێستا دراو وەربگرە!";
+		line3Small.text = "خەڵاتێک چاوەڕوانتە!";
+		buttonText.text = "دراوەکان کۆبکەرەوە!";
 	}
 
 	private void OkClicked()

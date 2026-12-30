@@ -206,7 +206,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Playernamelong
+  mText: "ناوی یاریزانی درێژ"
   mMaxLineWidth: 121
   mEncoding: 0
   mMaxLineCount: 1

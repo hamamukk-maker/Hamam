@@ -136,7 +136,7 @@ public class DiscountButton : MonoBehaviour
 		discountLabel.gameObject.active = true;
 		discountLabel.text = "COOL\nDEAL";
 		price.transform.localPosition = originalPricePosition + new Vector3(0f, 4f, 0f);
-		title.text = OnlineSettings.instance.GetValue("discount_deal_name", "Special Deal");
+		title.text = OnlineSettings.instance.GetValue("discount_deal_name", "ئۆفەری تایبەت");
 		description.text = sendDescription;
 		description.cachedTransform.localPosition = originalDescriptionPosition + new Vector3(0f, 3f, 0f);
 		description2.enabled = true;
@@ -174,7 +174,7 @@ public class DiscountButton : MonoBehaviour
 		discountLabel.gameObject.active = true;
 		discountLabel.text = Mathf.Abs(priceModifier) + " %\nOFF";
 		price.transform.localPosition = originalPricePosition + new Vector3(0f, 4f, 0f);
-		title.text = OnlineSettings.instance.GetValue("discount_deal_name", "Special Deal");
+		title.text = OnlineSettings.instance.GetValue("discount_deal_name", "ئۆفەری تایبەت");
 		description.text = InAppData.inAppData[productString].title;
 		description.cachedTransform.localPosition = originalDescriptionPosition + new Vector3(0f, 3f, 0f);
 		description2.enabled = true;

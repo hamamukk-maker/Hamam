@@ -240,9 +240,9 @@ public class ThemeButton : MonoBehaviour
             if (title != null)
             {
                 if (theme == Theme.HALLOWEEN)
-                    title.text = "Halloween ON";
+                    title.text = "هالۆوین: کراوە";
                 else
-                    title.text = "Halloween OFF";
+                    title.text = "هالۆوین: کوژراو";
             }
         }
         catch (System.Exception ex)

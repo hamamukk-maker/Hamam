@@ -1058,7 +1058,7 @@ public class PlayerInfo
 		_dailyWordPayedOutTime = _dailyWordExpireTime;
 		_dirty = true;
 		SaveIfDirty();
-		Flurry.LogEventWithAParameter("Daily Challenge completed", "Id", _dailyWord);
+		Flurry.LogEventWithAParameter("ئاستەنگی ڕۆژانە تەواو بوو", "Id", _dailyWord);
 	}
 
 	public char GetNewDailyLetter()

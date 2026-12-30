@@ -183,7 +183,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: 82e3b1c7ccc3a014eafda6832e915764, type: 2}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

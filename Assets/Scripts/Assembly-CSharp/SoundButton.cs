@@ -8,9 +8,9 @@ public class SoundButton : MonoBehaviour
 	[SerializeField]
 	private UILabel soundLabel;
 
-	private string _labelOff = "Sound OFF";
+	private string _labelOff = "دەنگ: کوژراو";
 
-	private string _labelOn = "Sound ON";
+	private string _labelOn = "دەنگ: کراوە";
 
 	private void Awake()
 	{

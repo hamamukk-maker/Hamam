@@ -870,7 +870,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 3}
-  mText: LOADING...
+  mText: "بارکردن..."
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1049,7 +1049,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 3}
-  mText: Pssst!
+  mText: "پسسس!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1106,7 +1106,7 @@ MonoBehaviour:
   mPivot: 1
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 3}
-  mText: Did you know that the inspector is only chasing you because he is worried
+  mText: "ئاگات لێیە کە پشکنەر تەنیا لە ترسی تۆدا بەدواتدا دەگەڕێت"
     about your safety
   mMaxLineWidth: 257
   mEncoding: 0

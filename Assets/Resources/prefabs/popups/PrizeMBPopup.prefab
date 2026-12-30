@@ -1865,7 +1865,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Prizes
+  mText: "خەڵاتەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1904,7 +1904,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: found in Mystery Box
+  mText: "لە سندووقی نهێنیدا دۆزراوەتەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -2174,7 +2174,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 33
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 100 000 coins!
+  mText: "100 000 دراو!"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -2965,7 +2965,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Jackpot!
+  mText: "خەڵاتی گەورە!"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -3020,7 +3020,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 31
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Jackpot!
+  mText: "خەڵاتی گەورە!"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -3059,7 +3059,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 32
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 100 000 coins!
+  mText: "100 000 دراو!"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -3301,7 +3301,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Mega
+  mText: "مێگا"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3340,7 +3340,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Headstart
+  mText: "پێشدەستپێک"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3488,7 +3488,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: coins
+  mText: "دراو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3540,7 +3540,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Trophies
+  mText: "جامەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3607,7 +3607,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 31
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Rare
+  mText: "دەگمەن"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3849,7 +3849,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Up to 10
+  mText: "تا 10"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3916,7 +3916,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Hoverboards
+  mText: "هۆڤەربۆردەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -3968,7 +3968,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Headstart
+  mText: "پێشدەستپێک"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -4077,7 +4077,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Up to 1500
+  mText: "تا 1500"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -4116,7 +4116,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: coins
+  mText: "دراو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -4155,7 +4155,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 31
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Special
+  mText: "تایبەت"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -4526,7 +4526,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 31
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Common
+  mText: "ئاسایی"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

@@ -346,7 +346,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: title
+  mText: "ناونیشان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -385,7 +385,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: desc
+  mText: "وەسف"
   mMaxLineWidth: 246
   mEncoding: 0
   mMaxLineCount: 0
@@ -490,7 +490,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: COOL!
+  mText: "زۆر باش!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

@@ -21,14 +21,14 @@ public class SeasonButton : MonoBehaviour
 		if (playerInfoInstance.currentSeasonPicked == PlayerInfo.Season.halloween)
 		{
 			icon.spriteName = "icon_halloween";
-			title.text = "Halloween ON";
+			title.text = "هالۆوین: کراوە";
 			desc.text = "Disable/Enable\nHalloween theme";
 			iconOff.GetComponent<UISprite>().enabled = false;
 		}
 		else if (playerInfoInstance.currentSeasonAvailable == PlayerInfo.Season.halloween)
 		{
 			icon.spriteName = "icon_halloween";
-			title.text = "Halloween OFF";
+			title.text = "هالۆوین: کوژراو";
 			desc.text = "Disable/Enable\nHalloween theme";
 			iconOff.GetComponent<UISprite>().enabled = true;
 		}

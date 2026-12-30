@@ -647,7 +647,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 13
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: "Menu\u0003"
+  mText: "مێنیو\\u0003"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -852,7 +852,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 14
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: "Friends\u0003\u0003"
+  mText: "هاوڕێیان\\u0003\\u0003"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -1057,7 +1057,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 14
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Trophies
+  mText: "جامەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1262,7 +1262,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 14
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Leaderboard
+  mText: "لیستی پێشەنگان"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1

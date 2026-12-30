@@ -76,7 +76,7 @@ public static class EarnCurrencyInfo
 
 	private const string ONLINESETTINGS_VIDEOADS_DEFAULTREWARD_KEY = "videoads_defaultreward";
 
-	private const string NOVIDEOS_NATIVE_POPUP_TITLE = "No videos available";
+	private const string NOVIDEOS_NATIVE_POPUP_TITLE = "هیچ ڤیدیۆیەک بەردەست نییە";
 
 	private const string NOVIDEOS_NATIVE_POPUP_MESSAGE = "We are currently out of videos to show you. Please try again later.";
 
@@ -94,7 +94,7 @@ public static class EarnCurrencyInfo
 			type = Type.VideoAd,
 			repeatability = Repeatability.Forever,
 			defaultAmountOfCoins = 100,
-			title = "Sponsored Video",
+			title = "ڤیدیۆی سپۆنسەرکراو",
 			desc = "Watch get {0} coins",
 			iconName = "icon_coinPack_1",
 			overrideAmountOfCoinsOnlineSettingKey = "videoads_defaultreward"
@@ -220,7 +220,7 @@ public static class EarnCurrencyInfo
 			int amountOfCoins2 = earnCurrencyProfile.GetAmountOfCoins();
 			if (!instance.PlayVideoIfAvailable(amountOfCoins2))
 			{
-				DeviceUtility.showNativePopup("No videos available", "We are currently out of videos to show you. Please try again later.", "OK");
+				DeviceUtility.showNativePopup("هیچ ڤیدیۆیەک بەردەست نییە", "We are currently out of videos to show you. Please try again later.", "OK");
 			}
 		}
 		else

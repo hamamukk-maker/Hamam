@@ -9,7 +9,7 @@ namespace Extra
 			try
 			{
 				int languageIndex = Wrapper.GetLanguageIndex();
-				if (languageIndex > 0)
+				if (true)
 				{
 					TextGame.Init();
 					int result;

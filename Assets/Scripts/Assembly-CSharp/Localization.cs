@@ -38,49 +38,21 @@ public class Localization : MonoBehaviour
 		{
 			if (string.IsNullOrEmpty(mLanguage))
 			{
-				currentLanguage = PlayerPrefs.GetString("Language");
-				if (string.IsNullOrEmpty(mLanguage))
-				{
-					currentLanguage = startingLanguage;
-					if (string.IsNullOrEmpty(mLanguage) && languages != null && languages.Length > 0)
-					{
-						currentLanguage = languages[0].name;
-					}
-				}
+				currentLanguage = "Kurdish";
 			}
 			return mLanguage;
 		}
 		set
 		{
-			if (!(mLanguage != value))
+			// تەنیا زمانی کۆردی چالاکە
+			startingLanguage = "Kurdish";
+			mLanguage = "Kurdish";
+			PlayerPrefs.SetString("Language", "Kurdish");
+			TextAsset asset = Resources.Load("Kurdish", typeof(TextAsset)) as TextAsset;
+			if (asset != null)
 			{
-				return;
+				Load(asset);
 			}
-			startingLanguage = value;
-			if (!string.IsNullOrEmpty(value))
-			{
-				if (languages != null)
-				{
-					int i = 0;
-					for (int num = languages.Length; i < num; i++)
-					{
-						TextAsset textAsset = languages[i];
-						if (textAsset != null && textAsset.name == value)
-						{
-							Load(textAsset);
-							return;
-						}
-					}
-				}
-				TextAsset textAsset2 = Resources.Load(value, typeof(TextAsset)) as TextAsset;
-				if (textAsset2 != null)
-				{
-					Load(textAsset2);
-					return;
-				}
-			}
-			mDictionary.Clear();
-			PlayerPrefs.DeleteKey("Language");
 		}
 	}
 

@@ -42,29 +42,29 @@ public class TutorialHoverboardPopup : CharacterPopup
 		if (Achievements.Instance.GetNumberOfHoverboardsUsed() == 0)
 		{
 			topTitle.text = "Need";
-			bottomTitle.text = "Help?";
+			bottomTitle.text = "یارمەتی؟";
 			subTitle.text = "Use the\nHOVERBOARDS!";
 			line1Big.text = "SURF AWAY from trouble!";
-			line1Small.text = "Boards save you from crashing";
-			line2Big.text = "How to ACTIVATE?";
-			line2Small.text = "DOUBLE TAP while running";
-			line3Big.text = "Where can I get MORE?";
-			line3Small.text = "Get Hoverboards in the Shop";
-			buttonText.text = "Get 3 Free!";
+			line1Small.text = "تەختەکان لە پێکدادان دەتپارێزن";
+			line2Big.text = "چۆن چالاک بکرێت؟";
+			line2Small.text = "لە کاتی ڕاکردندا دوو جار لێبدە";
+			line3Big.text = "لە کوێ دەتوانم زیاتر بەدەست بهێنم؟";
+			line3Small.text = "هۆڤەربۆرد لە فرۆشگا بەدەستبهێنە";
+			buttonText.text = "3 دانەی خۆڕایی وەربگرە!";
 			hoverboardScreenType = "GuidelineHoverboardNeverUsed";
 		}
 		else
 		{
-			topTitle.text = "Out of";
-			bottomTitle.text = "Boards?";
+			topTitle.text = "لە";
+			bottomTitle.text = "تەختە؟";
 			subTitle.text = "Here's 3 to\nget you going!";
 			line1Big.text = "SURF AWAY from trouble!";
-			line1Small.text = "Boards save you from crashing";
-			line2Big.text = "Have another GO!";
-			line2Small.text = "Get a flying start with 3 FREE Boards";
-			line3Big.text = "Where can I get MORE?";
-			line3Small.text = "Get Hoverboards in the Shop";
-			buttonText.text = "Get 3 Free!";
+			line1Small.text = "تەختەکان لە پێکدادان دەتپارێزن";
+			line2Big.text = "جارێکی تریش هەوڵبدەرەوە!";
+			line2Small.text = "بە 3 تەختەی خۆڕایی دەستپێکێکی فڕیوت بۆ دەستەبەر بکە";
+			line3Big.text = "لە کوێ دەتوانم زیاتر بەدەست بهێنم؟";
+			line3Small.text = "هۆڤەربۆرد لە فرۆشگا بەدەستبهێنە";
+			buttonText.text = "3 دانەی خۆڕایی وەربگرە!";
 			hoverboardScreenType = "GuidelineHoverboardNeverBought";
 		}
 	}

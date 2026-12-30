@@ -614,7 +614,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Tap friend's name to deselect
+  mText: "بۆ هەڵوەشاندنەوەی هەڵبژاردن لەسەر ناوی هاوڕێ لێبدە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -653,7 +653,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: to selected friends (3)
+  mText: "بۆ هاوڕێ هەڵبژێردراوەکان (3)"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -720,7 +720,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Send message
+  mText: "پەیام بنێرە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -843,7 +843,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Post to your wall
+  mText: "لەسەر دیوارەکەت بڵاوی بکەرەوە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -882,7 +882,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: to tell your friends about Subway Surfers!
+  mText: "بۆ ئەوەی بە هاوڕێیانت لەبارەی Subway Surfersـەوە بڵێیت!"
   mMaxLineWidth: 148
   mEncoding: 0
   mMaxLineCount: 0

@@ -23,7 +23,7 @@ public class FriendHandlerCrew : MonoBehaviour
 	private void Awake()
 	{
 		_grid = GetComponent<UIGrid>();
-		NoFriends.text = "Add friends through Facebook";
+		NoFriends.text = "لە فەیسبوکەوە هاوڕێ زیاد بکە";
 	}
 
 	public void InitCrew()

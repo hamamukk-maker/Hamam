@@ -29,7 +29,7 @@ public class Trophies
 			new TrophyData
 			{
 				name = "Gemstone",
-				description = "It belongs in a museum!",
+				description = "شایەنی مۆزەخانەیە!",
 				spriteUnlocked = "trophy_diamond"
 			}
 		},
@@ -37,7 +37,7 @@ public class Trophies
 			Trophy.goldbar,
 			new TrophyData
 			{
-				name = "Gold Bar",
+				name = "شەمشەی زێڕ",
 				description = "Directly from Fort Knox.",
 				spriteUnlocked = "trophy_gold"
 			}
@@ -46,8 +46,8 @@ public class Trophies
 			Trophy.goldChainClock,
 			new TrophyData
 			{
-				name = "Classy Clock",
-				description = "Show your style like Flavor Flav!",
+				name = "کاتژمێری شیک",
+				description = "ستایلەکەت پیشان بدە!",
 				spriteUnlocked = "trophy_goldChainClock"
 			}
 		},
@@ -55,7 +55,7 @@ public class Trophies
 			Trophy.goldChainDollar,
 			new TrophyData
 			{
-				name = "Dollar Chain",
+				name = "زنجیری دۆلار",
 				description = "Bring some bling to the party.",
 				spriteUnlocked = "trophy_goldChainDollar"
 			}
@@ -64,7 +64,7 @@ public class Trophies
 			Trophy.goldSkull,
 			new TrophyData
 			{
-				name = "The Paperweight",
+				name = "کاغەزگر",
 				description = "A little Gold Sapiens.",
 				spriteUnlocked = "trophy_goldSkull"
 			}
@@ -82,8 +82,8 @@ public class Trophies
 			Trophy.lpBlack,
 			new TrophyData
 			{
-				name = "Platinum Record",
-				description = "Bring the beat back!",
+				name = "تۆماری پلاتینیۆم",
+				description = "ڕیتمەکە بگەڕێنەوە!",
 				spriteUnlocked = "trophy_lpBlack"
 			}
 		},
@@ -91,7 +91,7 @@ public class Trophies
 			Trophy.tapeBlack,
 			new TrophyData
 			{
-				name = "Cassette Tape",
+				name = "تۆپی کاسێت",
 				description = "Retro musicology.",
 				spriteUnlocked = "trophy_tapeBlack"
 			}

@@ -105,7 +105,7 @@ public class UpgradeScreenSetup : MonoBehaviour
 		_hasStartedToFillTable = true;
 		UILabel uILabel = NGUITools.AddWidget<UILabel>(base.gameObject);
 		uILabel.font = headerFont;
-		uILabel.text = "Single Use";
+		uILabel.text = "تەنیا یەک جار";
 		uILabel.color = new Color(0f, 0.2901961f, 0.5019608f, 1f);
 		uILabel.name = string.Format("{0:000}", numberOfObjects);
 		uILabel.supportEncoding = false;

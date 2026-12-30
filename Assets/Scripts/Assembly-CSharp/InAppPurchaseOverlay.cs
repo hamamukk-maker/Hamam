@@ -8,7 +8,7 @@ public class InAppPurchaseOverlay : MonoBehaviour
 	{
 		if (titleLabel != null)
 		{
-			titleLabel.text = "Contacting Google Play...";
+			titleLabel.text = "پەیوەندی بە Google Playـەوە دەکرێت...";
 		}
 		else
 		{

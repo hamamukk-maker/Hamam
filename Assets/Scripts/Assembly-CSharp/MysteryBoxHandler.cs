@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class MysteryBoxHandler : MonoBehaviour
 {
-	private const string CONTINUELABEL_OPEN = "Tap to open";
+	private const string CONTINUELABEL_OPEN = "لێبدە بۆ کردنەوە";
 
-	private const string CONTINUELABEL_CONTINUE = "Tap to continue";
+	private const string CONTINUELABEL_CONTINUE = "لێبدە بۆ بەردەوامبوون";
 
 	private const float MOVE_IN_NEXT_MYSTERYBOX_DURATION = 0.35f;
 
@@ -266,11 +266,11 @@ public class MysteryBoxHandler : MonoBehaviour
 		switch (type)
 		{
 		case MysteryBox.Type.Normal:
-			Flurry.LogEventWithAParameter("Mysterybox view prices", "Screen Name", "ShowMysteryBox");
+			Flurry.LogEventWithAParameter("بینینی نرخەکانی سندووقی نهێنی", "Screen Name", "ShowMysteryBox");
 			prizeList = NGUITools.AddChild(base.gameObject, Resources.Load("Prefabs/Popups/PrizeMBPopup") as GameObject);
 			break;
 		case MysteryBox.Type.Super:
-			Flurry.LogEventWithAParameter("Mysterybox view prices", "Screen Name", "ShowSuperMysteryBox");
+			Flurry.LogEventWithAParameter("بینینی نرخەکانی سندووقی نهێنی", "Screen Name", "ShowSuperMysteryBox");
 			prizeList = NGUITools.AddChild(base.gameObject, Resources.Load("Prefabs/Popups/PrizeSMBPopup") as GameObject);
 			break;
 		default:
@@ -316,7 +316,7 @@ public class MysteryBoxHandler : MonoBehaviour
 			anotherBox = true;
 		}
 		ContinueLabel.alpha = 1f;
-		ContinueLabel.text = "Tap to open";
+		ContinueLabel.text = "لێبدە بۆ کردنەوە";
 		newTrophyLabel.gameObject.active = false;
 		slots = new GameObject[_numberOfBoxes];
 		_boxes = new GameObject[_numberOfBoxes];
@@ -598,7 +598,7 @@ public class MysteryBoxHandler : MonoBehaviour
 		PlayerInfo.Instance.SaveIfDirty();
 		Flurry.LogEvent("Mystery Box opened");
         yield return new WaitForSecondsRealtime(1f);
-		ContinueLabel.text = "Tap to continue";
+		ContinueLabel.text = "لێبدە بۆ بەردەوامبوون";
 		StartCoroutine(AnimateAlpha(ContinueLabel, 0.5f, 1f));
 		while (!Input.GetMouseButtonUp(0))
 		{

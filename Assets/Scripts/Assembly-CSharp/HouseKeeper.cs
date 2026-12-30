@@ -59,31 +59,31 @@ public class HouseKeeper : MonoBehaviour
 			{
 				instance.currentSeasonAvailable = PlayerInfo.Season.halloween;
 				nORMAL = Theme.HALLOWEEN;
-				Debug.Log("Halloween time");
+				Debug.Log("کاتی هالۆوین");
 			}
 			else if (valueString.Equals("xmas"))
 			{
 				nORMAL = Theme.NORMAL;
 				instance.currentSeasonAvailable = PlayerInfo.Season.none;
-				Debug.Log("xmas time");
+				Debug.Log("کاتی کریسمس");
 			}
 			else if (valueString.Equals("easter"))
 			{
 				nORMAL = Theme.NORMAL;
 				instance.currentSeasonAvailable = PlayerInfo.Season.none;
-				Debug.Log("easter time");
+				Debug.Log("کاتی ئیستەر");
 			}
 			else if (valueString.Equals("normal"))
 			{
 				nORMAL = Theme.NORMAL;
 				instance.currentSeasonAvailable = PlayerInfo.Season.none;
-				Debug.Log("normal time");
+				Debug.Log("کاتی ئاسایی");
 			}
 			else
 			{
 				instance.currentSeasonAvailable = Globals.UPDATE_DEFAULT_SEASON;
 				nORMAL = Globals.UPDATE_DEFAULT_THEME;
-				Debug.Log("Default theme");
+				Debug.Log("تەمی بنەڕەتی");
 			}
             if (PlayerPrefs.GetInt("OPTION_SEASON", 1) != 0)
             {
@@ -121,7 +121,7 @@ public class HouseKeeper : MonoBehaviour
             // Respect manual override: do not auto-revert if the user manually set a theme
             if (!ThemeManager.Instance.ManualOverride && ThemeManager.Instance.themeForSeason(PlayerInfo.Instance.currentSeasonAvailable).TimeToExpire.Ticks < 0)
             {
-                Debug.Log("Theme expired!");
+                Debug.Log("تەمەی تەواو بوو!");
                 ThemeManager.Instance.Theme = Theme.NORMAL;
                 instance.currentSeasonAvailable = PlayerInfo.Season.none;
                 instance.currentSeasonPicked = instance.currentSeasonAvailable;

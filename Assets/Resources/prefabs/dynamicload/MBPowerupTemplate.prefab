@@ -83,7 +83,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 25
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 1x HeadStart 500
+  mText: "1x پێشدەستپێکی 500"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

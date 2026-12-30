@@ -162,7 +162,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 18
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: COLLECT ALL
+  mText: "هەمووی کۆبکەرەوە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0

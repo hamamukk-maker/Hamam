@@ -504,6 +504,7 @@ public class UIFont : MonoBehaviour
 		{
 			return mReplacement.WrapText(text, maxWidth, maxLineCount, encoding, symbolStyle);
 		}
+		text = ArabicShaper.Shape(text);
 		int num = Mathf.RoundToInt(maxWidth * (float)size);
 		if (num < 1)
 		{
@@ -673,6 +674,7 @@ public class UIFont : MonoBehaviour
 		}
 		else
 		{
+			text = ArabicShaper.Shape(text);
 			if (mFont == null || text == null)
 			{
 				return;

@@ -1025,7 +1025,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Missions
+  mText: "ئەرکەکان"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1064,7 +1064,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: MISSION SET Number 42
+  mText: "کۆمەڵەی ئەرکەکان ژمارە 42"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1131,7 +1131,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 23
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: REWARD
+  mText: "خەڵات"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1214,7 +1214,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 22
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: REWARD
+  mText: "خەڵات"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1253,7 +1253,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 22
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1308,7 +1308,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 22
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: Multiplier
+  mText: "زۆرکەر"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1363,7 +1363,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 21
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1402,7 +1402,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 21
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: Multiplier
+  mText: "زۆرکەر"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1441,7 +1441,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 22
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Missions can be Skipped in the Shop
+  mText: "دەتوانیت ئەرکەکان لە فرۆشگا تێپەڕێنیت"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1570,7 +1570,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: 0 % DONE
+  mText: "0 % تەواو بوو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -1719,7 +1719,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 37
   mFont: {fileID: 114724804207875695, guid: 1b6a4cc8c16b09942ad79600e692a560, type: 2}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1774,7 +1774,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 36
   mFont: {fileID: 114724804207875695, guid: 1b6a4cc8c16b09942ad79600e692a560, type: 2}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1945,7 +1945,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 27
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Mission 1 text should make sure that two lines fit.
+  mText: "دەقی ئەرکی 1 دەبێت لە دوو هێڵدا جێی بێتەوە."
   mMaxLineWidth: 242
   mEncoding: 0
   mMaxLineCount: 0
@@ -2113,7 +2113,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 27
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Mission 2 text is long and arduous and bla bla bla...
+  mText: "دەقی ئەرکی 2 درێژ و سەختە و bla bla bla..."
   mMaxLineWidth: 242
   mEncoding: 0
   mMaxLineCount: 0
@@ -2281,7 +2281,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 27
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Mission 3 text is pretty long too , but still only 2 lines
+  mText: "دەقی ئەرکی 3 ئەویش درێژە، بەڵام هێشتا تەنیا 2 هێڵە"
   mMaxLineWidth: 242
   mEncoding: 0
   mMaxLineCount: 0

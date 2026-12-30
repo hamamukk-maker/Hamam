@@ -519,7 +519,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Thanks\nfor\nUpdating!
+  mText: "سوپاس\\nبۆ\\nنوێکردنەوە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -558,7 +558,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: "* 5 cool CHARACTERS\n* New MISSIONS\n* Better daily REWARDS\n* Up your game with the DOUBLE COIN Booster!"
+  mText: "* 5 کەسایەتی نایاب\\n* ئەرکی نوێ\\n* خەڵاتی ڕۆژانەی باشتر\\n* بە بەهێزکەری دراوی دوو هێندە یارییەکەت بەرز بکەرەوە!"
   mMaxLineWidth: 234
   mEncoding: 0
   mMaxLineCount: 0
@@ -694,7 +694,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: OK
+  mText: "باشە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

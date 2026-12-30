@@ -328,7 +328,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Log in
+  mText: "چوونەژوورەوە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -367,7 +367,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: "to get\u0003"
+  mText: "بۆ وەرگرتنی\\u0003"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -406,7 +406,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: 5000 BONUS
+  mText: "5000 خەڵات"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

@@ -40,12 +40,12 @@ public class TutorialDoubleCoinsPopup : CharacterPopup
 		topTitle.text = "Double";
 		centerTitle.text = "Your";
 		bottomTitle.text = "Coins";
-		line1Big.text = "Get the Double Coin BOOSTER!";
+		line1Big.text = "بەهێزکەری دراوی دوو هێندە وەربگرە!";
 		line1Small.text = "Every Coin = 2 COINS";
-		line2Big.text = "Buy once, keep FOREVER!";
-		line2Small.text = "Get Upgrades and New Stuff FASTER";
-		line3Big.text = "BOOST your game!";
-		line3Small.text = "Collected Coins will be worth DOUBLE";
+		line2Big.text = "یەک جار بکڕە، هەمیشە هی تۆیە!";
+		line2Small.text = "بەرزکردنەوە و شتی نوێ خێراتر بەدەستبهێنە";
+		line3Big.text = "یارییەکەت بەهێز بکە!";
+		line3Small.text = "دراوە کۆکراوەکان دوو هێندە دەبن";
 		if (doubleCoins == null)
 		{
 			doubleCoins = NGUITools.AddChild(base.gameObject, doubleCoinsPrefab);

@@ -6,12 +6,12 @@ public class DescriptionButtonHelper : UIBasicButton
 		{
 			UIScreenController.Instance.ClosePopup();
 			UIScreenController.Instance.QueuePopup("PrizeMBPopup");
-			Flurry.LogEventWithAParameter("Mysterybox view prices", "Screen Name", "QuickBoost");
+			Flurry.LogEventWithAParameter("بینینی نرخەکانی سندووقی نهێنی", "Screen Name", "QuickBoost");
 		}
 		else
 		{
 			UIScreenController.Instance.QueuePopup("PrizeMBPopup");
-			Flurry.LogEventWithAParameter("Mysterybox view prices", "Screen Name", "Boost");
+			Flurry.LogEventWithAParameter("بینینی نرخەکانی سندووقی نهێنی", "Screen Name", "Boost");
 		}
 	}
 }

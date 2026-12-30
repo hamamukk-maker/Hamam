@@ -316,7 +316,7 @@ public class FriendHandlerBrag : MonoBehaviour
 			SocialManager.instance.BragNotify(PlayerInfo.Instance.highestScore, bragList);
 			bragNotifyDone = true;
 		}
-		preBragPopupString = "You beat";
+		preBragPopupString = "تۆ تێپەڕاندت";
 		string text;
 		if (_bragList.Count == 1)
 		{
@@ -325,13 +325,13 @@ public class FriendHandlerBrag : MonoBehaviour
 		else if (_bragList.Count == 2)
 		{
 			text = preBragPopupString;
-			preBragPopupString = text + " " + _bragList[0].name + " and " + _bragList[1].name;
+			preBragPopupString = text + " " + _bragList[0].name + " و " + _bragList[1].name;
 		}
 		else
 		{
 			int num = bragList.Count - 1;
 			text = preBragPopupString;
-			preBragPopupString = text + " " + _bragList[0].name + " and " + num + " other friend" + ((num <= 1) ? string.Empty : "s");
+			preBragPopupString = text + " " + _bragList[0].name + " و " + num + " other friend" + ((num <= 1) ? string.Empty : "s");
 		}
 		text = preBragPopupString;
 		preBragPopupString = text + " with a score of " + PlayerInfo.Instance.highestScore + "!";

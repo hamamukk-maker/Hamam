@@ -260,7 +260,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: High Score
+  mText: "بەرزترین خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

@@ -112,7 +112,7 @@ public class UIIngameUpdater : IgnoreTimeScale
 		float num = UpdateRealTimeDelta();
 		num *= 1.75f;
 		countdownSeconds -= num;
-		countdownStartingLabel.text = "Starting in";
+		countdownStartingLabel.text = "دەستپێدەکات لە";
 		countdownLabel.text = Mathf.CeilToInt(countdownSeconds).ToString();
 		if (cachedCountdownLabelScale == Vector3.zero)
 		{

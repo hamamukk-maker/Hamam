@@ -1310,13 +1310,13 @@ public class SocialManager : MonoBehaviour
 			}
 			list.Sort((Friend x, Friend y) => y.score - x.score);
 		}
-		string value = ((list == null || list.Count == 0) ? ("I just scored " + PlayerInfo.Instance.highestScore + " points dodging trains in Subway Surfers on my " + GetDeviceTypeString() + ". Check it out!") : ((list.Count == 1) ? ("I just scored " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " and beat " + list[0].fbProfile.fullName) : ((list.Count == 2) ? ("I just scored " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " and beat " + list[0].fbProfile.fullName + " and " + list[1].fbProfile.fullName) : ((list.Count != 3) ? ("I just scored " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " and beat " + list[0].fbProfile.fullName + ", " + list[1].fbProfile.fullName + " and " + (list.Count - 2) + " others") : ("I just scored " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " and beat " + list[0].fbProfile.fullName + ", " + list[1].fbProfile.fullName + " and " + list[2].fbProfile.fullName)))));
+		string value = ((list == null || list.Count == 0) ? ("تازە ئەم خاڵەم تۆمار کرد: " + PlayerInfo.Instance.highestScore + " points dodging trains in Subway Surfers on my " + GetDeviceTypeString() + ". Check it out!") : ((list.Count == 1) ? ("تازە ئەم خاڵەم تۆمار کرد: " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " و تێپەڕاندی " + list[0].fbProfile.fullName) : ((list.Count == 2) ? ("تازە ئەم خاڵەم تۆمار کرد: " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " و تێپەڕاندی " + list[0].fbProfile.fullName + " و " + list[1].fbProfile.fullName) : ((list.Count != 3) ? ("تازە ئەم خاڵەم تۆمار کرد: " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " و تێپەڕاندی " + list[0].fbProfile.fullName + ", " + list[1].fbProfile.fullName + " و " + (list.Count - 2) + " others") : ("تازە ئەم خاڵەم تۆمار کرد: " + PlayerInfo.Instance.highestScore + " points in Subway Surfers on my " + GetDeviceTypeString() + " و تێپەڕاندی " + list[0].fbProfile.fullName + ", " + list[1].fbProfile.fullName + " و " + list[2].fbProfile.fullName)))));
 		Dictionary<string, string> dictionary = new Dictionary<string, string>();
 		dictionary.Add("link", "http://redirect.kiloo.com/subwayapp.php");
-		dictionary.Add("name", "New Subway Surfers High Score");
+		dictionary.Add("name", "خاڵی بەرزی نوێ لە Subway Surfers");
 		dictionary.Add("picture", "http://hoodrunner.kiloo.com/fblogo.png");
 		dictionary.Add("caption", value);
-		dictionary.Add("description", "Download Subway Surfers now");
+		dictionary.Add("description", "ئێستا Subway Surfers داگرە");
 		Dictionary<string, string> parameters = dictionary;
 		FacebookAndroid.showDialog("stream.publish", parameters);
 		Flurry.LogGenericSocialAction();

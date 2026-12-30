@@ -62,8 +62,8 @@ public class Characters
 			new Model
 			{
 				modelName = "Jake",
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -72,11 +72,11 @@ public class Characters
 			{
 				modelName = "Tricky",
 				unlockType = UnlockType.tokens,
-				tokenName = "Tricky's Hat",
+				tokenName = "کڵاوی تریکی",
 				tokenSprite2dName = "trophy_tricky_token",
 				Price = 3,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -84,12 +84,12 @@ public class Characters
 			new Model
 			{
 				modelName = "Fresh",
-				tokenName = "Fresh's Stereo",
+				tokenName = "ستێریۆی فرێش",
 				tokenSprite2dName = "trophy_fresh_token",
 				unlockType = UnlockType.tokens,
 				Price = 50,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -101,8 +101,8 @@ public class Characters
 				tokenName = "Spike's Guitar",
 				tokenSprite2dName = "trophy_spike_token",
 				Price = 200,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -111,12 +111,12 @@ public class Characters
 			{
 				modelName = "Yutani",
 				unlockType = UnlockType.tokens,
-				tokenName = "Yutani's UFO",
+				tokenName = "یو ئێف ئۆی یوتانی",
 				tokenSprite2dName = "trophy_yutani_token",
 				Price = 500,
 				missionTargetKey = Missions.MissionTarget.HaveYutani,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -127,8 +127,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 7000,
 				missionTargetKey = Missions.MissionTarget.HaveLucy,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -139,8 +139,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 20000,
 				missionTargetKey = Missions.MissionTarget.HaveNinja,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -151,8 +151,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 40000,
 				missionTargetKey = Missions.MissionTarget.HaveFrank,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -163,8 +163,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 80000,
 				missionTargetKey = Missions.MissionTarget.HaveKing,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -175,8 +175,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 150000,
 				missionTargetKey = Missions.MissionTarget.HaveFrizzy,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -187,8 +187,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 12000,
 				missionTargetKey = Missions.MissionTarget.HaveTag,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -199,8 +199,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 30000,
 				missionTargetKey = Missions.MissionTarget.HaveTasha,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -211,8 +211,8 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 120000,
 				missionTargetKey = Missions.MissionTarget.HaveZoe,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
@@ -223,34 +223,34 @@ public class Characters
 				unlockType = UnlockType.coins,
 				Price = 350000,
 				missionTargetKey = Missions.MissionTarget.HaveBrody,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
 			CharacterType.princek,
 			new Model
 			{
-				modelName = "Prince K",
+				modelName = "شازادە کەی",
 				unlockType = UnlockType.coins,
 				Price = 980000,
 				missionTargetKey = Missions.MissionTarget.HavePrinceK,
-				characterDescriptionPreBuy = "This is a pre buy character description.",
-				characterDescriptionPostBuy = "This is a post buy character description"
+				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
 		},
 		{
 			CharacterType.zombiejake,
 			new Model
 			{
-				modelName = "Zombie Jake",
+				modelName = "جەیکی زۆمبی",
 				unlockType = UnlockType.coins,
 				Price = 95000,
 				characterDescriptionPreBuy = "Zombie Jake only appears during Halloween. Get him now.",
-				characterDescriptionPostBuy = "This is a post buy character description",
+				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین",
 				isNewInThisUpdate = true,
 				characterSeason = PlayerInfo.Season.halloween,
-				characterSeasonLimitedDescription = "Halloween Special"
+				characterSeasonLimitedDescription = "تایبەتی هالۆوین"
 			}
 		}
 	};

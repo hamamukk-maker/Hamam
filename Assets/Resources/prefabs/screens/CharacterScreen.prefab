@@ -741,7 +741,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 2}
-  mText: Tricky
+  mText: "تریکی"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -780,7 +780,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Get it during Halloween
+  mText: "لە کاتی هالۆوین بەدەستی بهێنە"
   mMaxLineWidth: 150
   mEncoding: 0
   mMaxLineCount: 0
@@ -873,7 +873,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: 99 DAYS
+  mText: "99 ڕۆژ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -912,7 +912,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: LEFT
+  mText: "چەپ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1176,7 +1176,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: 13 days 03:12:34
+  mText: "13 ڕۆژ 03:12:34"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1764,7 +1764,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: SELECTED
+  mText: "هەڵبژێردراو"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -1819,7 +1819,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: FROM
+  mText: "لە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0
@@ -1858,7 +1858,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: GET
+  mText: "وەربگرە"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 0

@@ -330,7 +330,7 @@ MonoBehaviour:
   mPivot: 7
   mDepth: 4
   mFont: {fileID: 114724804207875695, guid: a7482504dedffd14994046e914f5c738, type: 2}
-  mText: "Menu\u0003"
+  mText: "مێنیو\\u0003"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1

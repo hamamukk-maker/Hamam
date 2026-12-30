@@ -559,7 +559,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Coin Pack
+  mText: "پاکێجی دراو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -627,7 +627,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Double all coin pickups
+  mText: "هەموو دراوەکان دوو هێندە دەکات"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -666,7 +666,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 2
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: DKK99.99
+  mText: "DKK99.99"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -705,7 +705,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: "6000\u0003 Coins"
+  mText: "6000 دراو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -772,7 +772,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: "40 %\nOFF"
+  mText: "40 %\\nداشکاندن"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -811,7 +811,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: 1 day 11:11:11
+  mText: "1 ڕۆژ 11:11:11"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -860,7 +860,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 7136cc6287e2daa458078efb97690244, type: 2}
-  mText: Limited Offer
+  mText: "ئۆفەری سنووردار"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

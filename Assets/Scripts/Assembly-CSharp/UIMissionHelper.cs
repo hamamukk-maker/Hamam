@@ -157,11 +157,11 @@ public class UIMissionHelper : MonoBehaviour
 		progressLabel.text = string.Format("{0:0 %}   DONE", (float)num / 3f);
 		if (isMissionScreen)
 		{
-			MissionSetLabel.text = "MISSION SET Number " + PlayerInfo.Instance.missionCompletedSum;
+			MissionSetLabel.text = "کۆمەڵەی ئەرکەکان ژمارە " + PlayerInfo.Instance.missionCompletedSum;
 			if (PlayerInfo.Instance.rawMultiplier == 30)
 			{
 				RewardExplanationLine1.text = "Super";
-				RewardExplanationLine2.text = "Mystery Box";
+				RewardExplanationLine2.text = "سندووقی نهێنی";
 			}
 			else
 			{

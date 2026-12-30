@@ -119,7 +119,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 25
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: 1x Yutani's UFO
+  mText: "1x یو ئێف ئۆی یوتانی"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -158,7 +158,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 25
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Collect 500 to unlock Yutani Character.....
+  mText: "500 کۆبکەرەوە بۆ کردنەوەی کارەکتەری یوتانی....."
   mMaxLineWidth: 250
   mEncoding: 0
   mMaxLineCount: 3

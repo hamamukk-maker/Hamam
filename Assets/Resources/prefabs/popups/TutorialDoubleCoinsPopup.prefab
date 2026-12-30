@@ -1147,7 +1147,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: "line3a\u0003"
+  mText: "هێڵی 3"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

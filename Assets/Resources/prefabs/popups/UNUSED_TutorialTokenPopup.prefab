@@ -628,7 +628,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: a Token!
+  mText: "تۆکنێک!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -752,7 +752,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: You got
+  mText: "تۆ بەدەستت هێنا:"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -956,7 +956,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: A Hat, a Guitar, a Stereo?
+  mText: "کڵا، گیتار، یان ستێریۆ؟"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -995,7 +995,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Each token belongs to an Avatar
+  mText: "هەر تۆکنێک هی کارەکتەرێکە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1073,7 +1073,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Unlock new AVATARS!
+  mText: "کارەکتەری نوێ بکەرەوە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1112,7 +1112,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: 'Like: Get 5 Hats to UNLOCK Tricky'
+  mText: "لایک: 5 کڵا کۆبکەرەوە بۆ کردنەوەی تریکی"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1190,7 +1190,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: COLLECT all Tokens!
+  mText: "هەموو تۆکنەکان کۆبکەرەوە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1229,7 +1229,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: 1000 UFOs = GET Yutani!
+  mText: "1000 یو ئێف ئۆ = یوتانی وەربگرە!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1372,7 +1372,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Show Me Avatars
+  mText: "کارەکتەرەکانم پیشان بدە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

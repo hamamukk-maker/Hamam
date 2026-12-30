@@ -31,8 +31,8 @@ public class BragPopupHandler : MonoBehaviour
 				SendMessageButton.GetComponent<UIButtonColor>().defaultColor = new Color(1f, 1f, 1f, 0.5f);
 				SendMessageButton.icon.alpha = 0.5f;
 				SendMessageButton.line1.text = "Message auto-sent";
-				SendMessageButton.line2.text = "to friends you passed";
-				SendMessageButton.line3.text = "Disable in settings";
+				SendMessageButton.line2.text = "بۆ ئەو هاوڕێیانەی تێپەڕاندتت";
+				SendMessageButton.line3.text = "لە ڕێکخستنەکاندا بیکوژێنەوە";
 			}
 			else
 			{
@@ -50,7 +50,7 @@ public class BragPopupHandler : MonoBehaviour
 			SendMessageButton.icon.alpha = 1f;
 			SendMessageButton.line1.text = "Send message";
 			SendMessageButton.line2.text = "to selected friends (" + _bragHandler.bragList.Count + ")";
-			SendMessageButton.line3.text = "Tap friend's name to deselect";
+			SendMessageButton.line3.text = "بۆ هەڵوەشاندنەوەی هەڵبژاردن لەسەر ناوی هاوڕێ لێبدە";
 		}
 	}
 
@@ -67,15 +67,15 @@ public class BragPopupHandler : MonoBehaviour
 				FacebookBragButton.icon.alpha = 0.5f;
 				SendMessageButton.GetComponent<UIButtonColor>().defaultColor = new Color(1f, 1f, 1f, 0.5f);
 				FacebookBragButton.line1.text = "Posted to your wall";
-				FacebookBragButton.line2.text = "told your friends about Subway Surfers!";
+				FacebookBragButton.line2.text = "بە هاوڕێیانت لەبارەی Subway Surfersـەوە وتت!";
 			}
 			else
 			{
 				NGUITools.AddWidgetCollider(FacebookBragButton.gameObject);
 				FacebookBragButton.icon.alpha = 1f;
 				SendMessageButton.GetComponent<UIButtonColor>().defaultColor = new Color(1f, 1f, 1f, 1f);
-				FacebookBragButton.line1.text = "Post to your wall";
-				FacebookBragButton.line2.text = "tell your friends about Subway Surfers!";
+				FacebookBragButton.line1.text = "لەسەر دیوارەکەت بڵاوی بکەرەوە";
+				FacebookBragButton.line2.text = "بە هاوڕێیانت لەبارەی Subway Surfersـەوە بڵێ!";
 			}
 		}
 		else
@@ -83,8 +83,8 @@ public class BragPopupHandler : MonoBehaviour
 			NGUITools.AddWidgetCollider(FacebookBragButton.gameObject);
 			FacebookBragButton.icon.alpha = 1f;
 			SendMessageButton.GetComponent<UIButtonColor>().defaultColor = new Color(1f, 1f, 1f, 1f);
-			FacebookBragButton.line1.text = "Log in to Facebook";
-			FacebookBragButton.line2.text = "to tell your friends about Subway Surfers!";
+			FacebookBragButton.line1.text = "لە فەیسبوک چوونەژوورەوە بکە";
+			FacebookBragButton.line2.text = "بۆ ئەوەی بە هاوڕێیانت لەبارەی Subway Surfersـەوە بڵێیت!";
 		}
 	}
 

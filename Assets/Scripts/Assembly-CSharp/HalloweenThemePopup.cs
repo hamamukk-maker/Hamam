@@ -37,13 +37,13 @@ public class HalloweenThemePopup : CharacterPopup
 		SetCharacter(Characters.CharacterType.zombiejake);
 		topTitle.text = "Happy";
 		centerTitle.text = "Halloween";
-		bottomTitle.text = "Everyone!";
-		line1Big.text = "Get SPECIAL Zombie Jake!";
-		line1Small.text = "Only in the Shop for a LIMITED time";
-		line2Big.text = "SPOOKTACULAR new look!";
-		line2Small.text = "Get in the MOOD for the holiday!";
-		line3Big.text = "Want the CLASSIC look?";
-		line3Small.text = "You can switch back in SETTINGS!";
+		bottomTitle.text = "هەمووان!";
+		line1Big.text = "جەیکی زۆمبی تایبەت بەدەستبهێنە!";
+		line1Small.text = "تەنیا بۆ ماوەیەکی سنووردار لە فرۆشگا";
+		line2Big.text = "دیمەنی نوێی ترسناک!";
+		line2Small.text = "خۆت بۆ جەژن ئامادە بکە!";
+		line3Big.text = "دیمەنی کلاسیکت دەوێت؟";
+		line3Small.text = "دەتوانیت لە ڕێکخستنەکاندا بگەڕێیتەوە!";
 		buttonText.text = "OK";
 	}
 

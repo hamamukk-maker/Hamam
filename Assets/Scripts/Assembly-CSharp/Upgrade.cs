@@ -28,7 +28,7 @@ public struct Upgrade
 	{
 		if (pricesRaw == null)
 		{
-			Debug.LogWarning("Prices is not initialized");
+			Debug.LogWarning("نرخەکان ئامادە نین");
 			return -1;
 		}
 		return pricesRaw[tier] + levelPriceMultiplyer * Mathf.Clamp(Missions.Instance.currentMissionSet, 0, Missions.Instance.missionSetStoryCount);

@@ -39,7 +39,7 @@ public class Upgrades
 			PowerupType.headstart2000,
 			new Upgrade
 			{
-				name = "Mega Headstart",
+				name = "پێشدەستپێکی مێگا",
 				mysteryBoxDescription = "Activate at the beginning of a game to get a mega headstart",
 				durations = new float[1] { 1000f },
 				description = "Skip ahead 1000 meters in a run.",
@@ -51,7 +51,7 @@ public class Upgrades
 			PowerupType.mysterybox,
 			new Upgrade
 			{
-				name = "Mystery Box",
+				name = "سندووقی نهێنی",
 				description = string.Empty,
 				spawnProbability = 20f,
 				minimumMeters = 99999,
@@ -77,7 +77,7 @@ public class Upgrades
 			PowerupType.supersneakers,
 			new Upgrade
 			{
-				name = "Super Sneakers",
+				name = "پێڵاوی بەهێز",
 				description = "Increases the duration of the Super Sneakers.",
 				numberOfTiers = 6,
 				spawnProbability = 22f,
@@ -90,7 +90,7 @@ public class Upgrades
 			PowerupType.coinmagnet,
 			new Upgrade
 			{
-				name = "Coin Magnet",
+				name = "موگناتیسی دراو",
 				description = "Increases the duration of the Coin Magnet pickup.",
 				numberOfTiers = 6,
 				durations = new float[6] { 10f, 11.5f, 13.4f, 15.8f, 19f, 24f },
@@ -104,7 +104,7 @@ public class Upgrades
 			PowerupType.doubleMultiplier,
 			new Upgrade
 			{
-				name = "2x Multiplier",
+				name = "زۆرکەری 2 هێندە",
 				description = "Increases the duration of the Double Multiplier pickup.",
 				numberOfTiers = 6,
 				durations = new float[6] { 10f, 11.5f, 13.4f, 15.8f, 19f, 24f },
@@ -117,8 +117,8 @@ public class Upgrades
 			PowerupType.skipmission1,
 			new Upgrade
 			{
-				name = "Skip Mission 1",
-				description = "Skip your current mission 1",
+				name = "تێپەڕاندنی ئەرکی 1",
+				description = "ئەرکی ئێستات (1) تێپەڕێنە",
 				pricesRaw = new int[1] { 1500 },
 				iconName = "icon_upgrades_skipMission1",
 				levelPriceMultiplyer = 100
@@ -128,8 +128,8 @@ public class Upgrades
 			PowerupType.skipmission2,
 			new Upgrade
 			{
-				name = "Skip Mission 2",
-				description = "Skip your current mission 2",
+				name = "تێپەڕاندنی ئەرکی 2",
+				description = "ئەرکی ئێستات (2) تێپەڕێنە",
 				pricesRaw = new int[1] { 1500 },
 				iconName = "icon_upgrades_skipMission2",
 				levelPriceMultiplyer = 100
@@ -139,8 +139,8 @@ public class Upgrades
 			PowerupType.skipmission3,
 			new Upgrade
 			{
-				name = "Skip Mission 3",
-				description = "Skip your current mission 3",
+				name = "تێپەڕاندنی ئەرکی 3",
+				description = "ئەرکی ئێستات (3) تێپەڕێنە",
 				pricesRaw = new int[1] { 1500 },
 				iconName = "icon_upgrades_skipMission3",
 				levelPriceMultiplyer = 100

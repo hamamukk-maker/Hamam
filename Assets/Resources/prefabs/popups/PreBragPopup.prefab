@@ -480,7 +480,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 10
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Awesome!
+  mText: "نایاب!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -519,7 +519,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 10
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: '[test description]'
+  mText: "[وەسفی تاقیکردنەوە]"
   mMaxLineWidth: 240
   mEncoding: 0
   mMaxLineCount: 3
@@ -684,7 +684,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 29
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Brag
+  mText: "هەڵبەزێنە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

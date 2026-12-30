@@ -8,9 +8,9 @@ public class AutoMessageButton : MonoBehaviour
 	[SerializeField]
 	private UILabel Label;
 
-	private string _labelOff = "Auto Message OFF";
+	private string _labelOff = "پەیامی خۆکار: کوژراو";
 
-	private string _labelOn = "Auto Message ON";
+	private string _labelOn = "پەیامی خۆکار: کراوە";
 
 	private void Awake()
 	{

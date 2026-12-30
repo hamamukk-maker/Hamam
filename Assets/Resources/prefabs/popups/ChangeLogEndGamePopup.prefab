@@ -622,7 +622,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Surfer!
+  mText: "سەرفەر!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -718,7 +718,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: ed62294555c987e40a1f80580647a1fb, type: 2}
-  mText: Yo Elite
+  mText: "ئەی ئێلیت"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -757,7 +757,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: "More MISSIONS !\nNew CHARACTERS !"
+  mText: "ئەرکی زیاتر!\\nکارەکتەری نوێ!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -898,7 +898,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: New Missions ADDED!
+  mText: "ئەرکی نوێ زیاد کران!"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -937,7 +937,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Totally new missions to MASTER
+  mText: "ئەرکی تەواو نوێ بۆ تێپەڕاندن"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1015,7 +1015,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: 5 Awesome CHARACTERS
+  mText: "5 کەسایەتی نایاب"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1054,7 +1054,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Meet TASHE, ZOE, BRODY  + more
+  mText: "تاشا، زۆئی، برۆدی  + زۆری تریش بناسە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1132,7 +1132,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: "New SUPER MYSTERY BOX!\u0003"
+  mText: "سندووقی نهێنیی سوپەری نوێ!\\u0003"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1171,7 +1171,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 1
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: Get more Items + bigger Coin Wins
+  mText: "شتومەکی زیاتر + براوەی دراوی گەورەتر"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -1331,7 +1331,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 12
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Show Missions
+  mText: "ئەرکەکان پیشان بدە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0

@@ -633857,7 +633857,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 3}
-  mText: You unlocked
+  mText: "تۆ بەدەستت هێنا:"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -639577,7 +639577,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 3}
-  mText: "Mission Set \x03\ncomplete"
+  mText: "کۆمەڵەی ئەرکەکان\\nتەواو بوو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 2
@@ -643477,7 +643477,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 3}
-  mText: Mission Complete
+  mText: "ئەرک تەواو بوو"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -655686,7 +655686,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 3}
-  mText: Double coins
+  mText: "دراوی دوو هێندە"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
@@ -662550,7 +662550,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 0
   mFont: {fileID: 114724804207875695, guid: 82e3b1c7ccc3a014eafda6832e915764, type: 3}
-  mText: Score
+  mText: "خاڵ"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 0
@@ -664335,7 +664335,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 9
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 3}
-  mText: '[EECC32]G [EECC32]A [EECC32]M [EECC32]E '
+  mText: '[EECC32]ی[EECC32]ا[EECC32]ر[EECC32]ی'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -678187,7 +678187,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 7
   mFont: {fileID: 114724804207875695, guid: 9296835e919675f4aacc6c8ae63ddfc4, type: 3}
-  mText: '[494949]G [494949]A [494949]M [494949]E '
+  mText: '[494949]ی[494949]ا[494949]ر[494949]ی'
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 1
@@ -684015,7 +684015,7 @@ MonoBehaviour:
   mPivot: 4
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 3}
-  mText: 5 hoverbaords without dying
+  mText: "5 هۆڤەربۆرد بەبێ مردن"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1

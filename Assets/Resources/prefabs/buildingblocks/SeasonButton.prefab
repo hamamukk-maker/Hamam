@@ -255,7 +255,7 @@ MonoBehaviour:
   mPivot: 0
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: cec302de5bccb734c8d278685ff6a3bd, type: 2}
-  mText: "Disable/Enable\nHalloween theme\n"
+  mText: "چالاککردن/ناچالاککردن\\nتەمی هالۆوین\\n"
   mMaxLineWidth: 0
   mEncoding: 1
   mMaxLineCount: 2
@@ -408,7 +408,7 @@ MonoBehaviour:
   mPivot: 3
   mDepth: 8
   mFont: {fileID: 114724804207875695, guid: 3df9d6237a617eb4fafa7cd8be82f4f6, type: 2}
-  mText: Seasonel theme
+  mText: "تەمی وەرزی"
   mMaxLineWidth: 0
   mEncoding: 0
   mMaxLineCount: 1
