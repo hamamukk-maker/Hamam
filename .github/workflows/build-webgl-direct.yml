@@ -15,22 +15,16 @@ jobs:
     env:
       UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
       UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
-      BUILD_OUTPUT: ${{ github.workspace }}/build/WebGL
+      BUILD_OUTPUT: ${{ github.workspace }}/build/hamam-webgl-build
     steps:
       - uses: actions/checkout@v4
       - name: Build WebGL
         run: |
           mkdir -p build
-          "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -createManualActivationFile -logFile "$GITHUB_WORKSPACE/alf.log" || true
-          ls -la *.alf || true
-          curl -fsSL https://nodejs.org/dist/v20.18.0/node-v20.18.0-linux-x64.tar.xz -o /tmp/node.tar.xz && tar -xJf /tmp/node.tar.xz -C /opt && export PATH=/opt/node-v20.18.0-linux-x64/bin:$PATH && node --version
-          npx -y unity-activate --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" Unity_v2019.4.41f2.alf || true
-          ls -la *.ulf || true
-          for f in *.ulf; do "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -manualLicenseFile "$f" -logFile "$GITHUB_WORKSPACE/ulf.log" || true; done
           xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log" || (tail -100 "$GITHUB_WORKSPACE/build.log"; exit 1)
           tail -20 "$GITHUB_WORKSPACE/build.log"
-          touch build/WebGL/.nojekyll
-          ls -la build/WebGL
+          touch build/hamam-webgl-build/.nojekyll
+          ls -la build/hamam-webgl-build
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
@@ -44,8 +38,8 @@ jobs:
           cd /tmp
           git clone --branch gh-pages --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pages
           rm -rf pages/Build pages/TemplateData
-          cp -r "$GITHUB_WORKSPACE/build/WebGL/Build" pages/Build
-          cp -r "$GITHUB_WORKSPACE/build/WebGL/TemplateData" pages/TemplateData
+          cp -r "$GITHUB_WORKSPACE/build/hamam-webgl-build/Build" pages/Build
+          cp -r "$GITHUB_WORKSPACE/build/hamam-webgl-build/TemplateData" pages/TemplateData
           cd pages
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
