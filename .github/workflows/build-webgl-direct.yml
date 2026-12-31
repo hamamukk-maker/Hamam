@@ -20,19 +20,6 @@ jobs:
       BUILD_OUTPUT: ${{ github.workspace }}/build/WebGL
     steps:
       - uses: actions/checkout@v4
-      - name: Install Unity CLI and activate Personal license
-        run: |
-          curl -fsSL https://unity.com/install.sh | bash
-          export PATH="$HOME/.local/bin:$PATH"
-          unity license status || true
-          CLIENT="$HOME/.config/unityhub/external-modules/licensingClient/Unity.Licensing.Client"
-          ls -la "$(dirname "$CLIENT")"
-          DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1 "$CLIENT" --activate-all --include-personal --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" || true
-          DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1 "$CLIENT" --update-license --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" || true
-          find "$HOME" -name 'Unity_lic.ulf' -o -name 'UnityEntitlementLicense.xml' 2>/dev/null
-          mkdir -p "$HOME/.local/share/unity3d/Unity"
-          ULF=$(find "$HOME" -name 'Unity_lic.ulf' 2>/dev/null | head -1)
-          if [ -n "$ULF" ]; then cp "$ULF" "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"; echo "ulf installed"; else echo "NO ULF GENERATED"; fi
       - name: Build WebGL
         run: |
           mkdir -p build
