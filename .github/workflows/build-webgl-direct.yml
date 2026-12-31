@@ -23,7 +23,7 @@ jobs:
           mkdir -p build
           "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -createManualActivationFile -logFile "$GITHUB_WORKSPACE/alf.log" || true
           ls -la *.alf || true
-          apt-get update -qq && apt-get install -y -qq nodejs npm >/dev/null 2>&1 || true
+          curl -fsSL https://nodejs.org/dist/v20.18.0/node-v20.18.0-linux-x64.tar.xz -o /tmp/node.tar.xz && tar -xJf /tmp/node.tar.xz -C /opt && export PATH=/opt/node-v20.18.0-linux-x64/bin:$PATH && node --version
           npx -y unity-activate --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" Unity_v2019.4.41f2.alf || true
           ls -la *.ulf || true
           for f in *.ulf; do "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -manualLicenseFile "$f" -logFile "$GITHUB_WORKSPACE/ulf.log" || true; done
