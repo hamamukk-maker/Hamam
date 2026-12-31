@@ -5,10 +5,20 @@ name: Acquire Unity activation file
 # signed in with your Unity account to receive a license file (.ulf),
 # then add UNITY_LICENSE / UNITY_EMAIL / UNITY_PASSWORD as repository
 # secrets (Settings -> Secrets and variables -> Actions).
+#
+# This replaces game-ci/unity-request-activation-file@v2, which is
+# deprecated and now fails immediately. Instead it runs the Unity editor
+# directly from the GameCI docker image:
+#   unityci/editor:ubuntu-2019.4.41f2-base-3
+# (verified active on Docker Hub; editor binary is /opt/unity/Editor/Unity,
+# with a /usr/bin/unity-editor wrapper that adds xvfb + -batchmode).
+# Unity writes Unity_v2019.4.41f2.alf into the working directory.
+#
 # NOTE: Unity's current docs say manual activation is for serial-based
-# (Plus/Pro) licenses; whether it still issues a Personal .ulf this way
-# is uncertain. If it does not, activate a free Personal license in
-# Unity Hub locally and copy the resulting Unity_lic.ulf instead.
+# (Plus/Pro/Enterprise) licenses and no longer supports Personal; the
+# manual site may refuse to issue a Personal .ulf. If it does, activate
+# a free Personal license in Unity Hub on a computer and copy the
+# resulting Unity_lic.ulf instead (GameCI's current recommended route).
 on:
   workflow_dispatch: {}
 
@@ -19,16 +29,63 @@ jobs:
   activation:
     name: Request manual activation file
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container:
+      image: unityci/editor:ubuntu-2019.4.41f2-base-3
     steps:
-      - name: Request manual activation file
-        id: getManualLicenseFile
-        uses: game-ci/unity-request-activation-file@v2
-        with:
-          unityVersion: 2019.4.41f2
+      - name: Generate manual activation file (.alf)
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p "$GITHUB_WORKSPACE/activation"
+          cd "$GITHUB_WORKSPACE/activation"
+
+          # Prefer the image's unity-editor wrapper (xvfb-run + -batchmode);
+          # fall back to the editor binary at $UNITY_PATH/Editor/Unity.
+          if command -v unity-editor >/dev/null 2>&1; then
+            echo "Using unity-editor wrapper: $(command -v unity-editor)"
+            set +e
+            unity-editor -nographics -createManualActivationFile \
+              -logFile "$PWD/unity-activation.log" -quit
+            status=$?
+            set -e
+          else
+            UNITY_BIN="${UNITY_PATH:-/opt/unity}/Editor/Unity"
+            echo "Using editor binary: $UNITY_BIN"
+            test -x "$UNITY_BIN"
+            set +e
+            xvfb-run -a "$UNITY_BIN" -batchmode -nographics \
+              -createManualActivationFile \
+              -logFile "$PWD/unity-activation.log" -quit
+            status=$?
+            set -e
+          fi
+          echo "Unity exit code: $status"
+          echo "----- unity-activation.log -----"
+          cat unity-activation.log || true
+          echo "--------------------------------"
+
+          # Unity writes Unity_v<version>.alf into the working directory;
+          # search a few likely places just in case.
+          if ! ls ./*.alf >/dev/null 2>&1; then
+            found="$(find "$GITHUB_WORKSPACE" "$HOME" -maxdepth 3 -name '*.alf' 2>/dev/null | head -n 1 || true)"
+            if [ -n "$found" ]; then
+              cp "$found" .
+            fi
+          fi
+
+          ls -la
+          if ! ls ./*.alf >/dev/null 2>&1; then
+            echo "::error::No .alf activation file was generated (Unity exit code $status). See unity-activation.log above."
+            exit 1
+          fi
 
       - name: Expose as artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.getManualLicenseFile.outputs.filePath }}
-          path: ${{ steps.getManualLicenseFile.outputs.filePath }}
+          name: manual-activation-file
+          path: |
+            activation/*.alf
+            activation/unity-activation.log
           if-no-files-found: error
