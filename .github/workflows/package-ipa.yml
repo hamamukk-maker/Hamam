@@ -22,7 +22,7 @@ jobs:
           xcodebuild -version
           PROJECT=hamam-ios-xcode/Unity-iPhone.xcodeproj
           xcodebuild -project "$PROJECT" -list || true
-          xcodebuild archive -project "$PROJECT" -scheme Unity-iPhone -configuration Release -sdk iphoneos -archivePath "$PWD/Hamam.xcarchive" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" IPHONEOS_DEPLOYMENT_TARGET=12.0
+          xcodebuild archive -project "$PROJECT" -scheme Unity-iPhone -configuration Release -sdk iphoneos -archivePath "$PWD/Hamam.xcarchive" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" IPHONEOS_DEPLOYMENT_TARGET=12.0 OTHER_LDFLAGS="-Wl,-undefined,dynamic_lookup"
           APP=$(find Hamam.xcarchive -name "*.app" -maxdepth 4 | head -n 1)
           echo "App: $APP"
           mkdir -p Payload && cp -R "$APP" Payload/
