@@ -22,8 +22,8 @@ jobs:
           xcodebuild -version
           PROJECT=hamam-ios-xcode/Unity-iPhone.xcodeproj
           xcodebuild -project "$PROJECT" -list || true
-          sed -i '' 's/-mno-thumb//g' hamam-ios-xcode/Unity-iPhone.xcodeproj/project.pbxproj
-          xcodebuild archive -project "$PROJECT" -scheme Unity-iPhone -configuration Release -sdk iphoneos -archivePath "$PWD/Hamam.xcarchive" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" IPHONEOS_DEPLOYMENT_TARGET=12.0 OTHER_LDFLAGS="-Wl,-undefined,dynamic_lookup"
+          sed -i '' -e 's/-mno-thumb//g' -e 's/GCC_THUMB_SUPPORT = NO;/GCC_THUMB_SUPPORT = YES;/g' -e 's/ARCHS = armv7;/ARCHS = arm64;/g' hamam-ios-xcode/Unity-iPhone.xcodeproj/project.pbxproj
+          xcodebuild archive -project "$PROJECT" -scheme Unity-iPhone -configuration Release -sdk iphoneos -archivePath "$PWD/Hamam.xcarchive" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" IPHONEOS_DEPLOYMENT_TARGET=12.0 ARCHS=arm64 VALID_ARCHS=arm64 ENABLE_BITCODE=NO GCC_THUMB_SUPPORT=YES OTHER_LDFLAGS="-Wl,-undefined,dynamic_lookup"
           APP=$(find Hamam.xcarchive -name "*.app" -maxdepth 4 | head -n 1)
           echo "App: $APP"
           mkdir -p Payload && cp -R "$APP" Payload/
