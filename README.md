@@ -15,3 +15,5 @@ Subway Surfers Resurferd
 - **ماڵپەڕ:** https://hamamukk-maker.github.io/Hamam/
 - **IPA:** وەشانی IPAی واژۆنەکراو (unsigned IPA) بۆ دامەزراندن بە ESign بەردەستە
 - **سەرچاوە کراوە:** ئەم پرۆژەیە سەرچاوە کراوەیە (open source)
+- **داگرتنی IPA (Download IPA):** [داگرتن لە GitHub Releases — v1.0](https://github.com/hamamukk-maker/Hamam/releases/tag/v1.0)
+
