@@ -1,0 +1,55 @@
+name: Build WebGL (direct)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    name: Build WebGL
+    runs-on: ubuntu-latest
+    container:
+      image: unityci/editor:ubuntu-2019.4.41f2-webgl-3
+    env:
+      UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+      UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+      BUILD_OUTPUT: ${{ github.workspace }}/build/WebGL
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Unity CLI and activate Personal license
+        run: |
+          curl -fsSL https://unity.com/install.sh | bash
+          export PATH="$HOME/.local/bin:$PATH"
+          unity license status || true
+          CLIENT="$HOME/.config/unityhub/external-modules/licensingClient/Unity.Licensing.Client"
+          ls -la "$(dirname "$CLIENT")"
+          DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1 "$CLIENT" --activate-all --include-personal --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" || true
+          DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1 "$CLIENT" --update-license --username "$UNITY_EMAIL" --password "$UNITY_PASSWORD" || true
+          find "$HOME" -name 'Unity_lic.ulf' -o -name 'UnityEntitlementLicense.xml' 2>/dev/null
+          mkdir -p "$HOME/.local/share/unity3d/Unity"
+          ULF=$(find "$HOME" -name 'Unity_lic.ulf' 2>/dev/null | head -1)
+          if [ -n "$ULF" ]; then cp "$ULF" "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"; echo "ulf installed"; else echo "NO ULF GENERATED"; fi
+      - name: Build WebGL
+        run: |
+          mkdir -p build
+          xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -projectPath "$GITHUB_WORKSPACE" -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log" || (tail -100 "$GITHUB_WORKSPACE/build.log"; exit 1)
+          tail -20 "$GITHUB_WORKSPACE/build.log"
+          touch build/WebGL/.nojekyll
+          ls -la build/WebGL
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/WebGL
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
