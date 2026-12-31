@@ -1,0 +1,16 @@
+{
+"companyName": "Kiloo Games",
+"productName": "Subway Surf",
+"productVersion": "1.4.2",
+"dataUrl": "hamam-webgl-build.data.unityweb",
+"wasmCodeUrl": "hamam-webgl-build.wasm.code.unityweb",
+"wasmFrameworkUrl": "hamam-webgl-build.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.41f2"
+}
