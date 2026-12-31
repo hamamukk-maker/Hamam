@@ -35,8 +35,9 @@ jobs:
           mkdir -p build
           if [ -n "$UNITY_LICENSE" ]; then
             xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit \
-              -projectPath "$GITHUB_WORKSPACE" -executeMethod CIBuild.BuildWebGL \
-              -logFile "$GITHUB_WORKSPACE/build.log"
+              -projectPath "$GITHUB_WORKSPACE" \
+              -licenseFile "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf" \
+              -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log"
           else
             xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit \
               -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
