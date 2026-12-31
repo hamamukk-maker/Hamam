@@ -1,0 +1,1 @@
+{"dependencies":{"three":"^0.180.0"},"description":"Playable web version of Hamam — an original endless runner (Three.js)","devDependencies":{"esbuild":"^0.25.0"},"name":"hamam-run-web","private":true,"scripts":{"build":"node build.mjs"},"type":"module","version":"1.0.0"}

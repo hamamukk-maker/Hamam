@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>ڕاکردنی حەمام</title>
+<meta name="description" content="وەشانی وێبی پڕۆژەی Hamam — یارییەکی ڕاکردنی بێکۆتا لە وێبگەڕەکەتدا">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;overflow:hidden;background:#87ceeb;font-family:"Segoe UI",Tahoma,Arial,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+#game{position:fixed;inset:0}
+canvas{display:block}
+.overlay{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:10;padding:20px;text-align:center}
+.hidden{display:none!important}
+#menu{background:linear-gradient(180deg,rgba(30,40,90,.30),rgba(30,40,90,0) 40%,rgba(30,40,90,0) 60%,rgba(20,25,60,.45));justify-content:flex-start;padding-top:calc(22px + env(safe-area-inset-top))}
+#menu .spacer{flex:1}
+h1.title{font-size:clamp(38px,10vw,92px);font-weight:900;color:#fff;line-height:1.15;text-shadow:0 4px 0 #e07b1f,0 8px 0 rgba(0,0,0,.18),0 14px 34px rgba(0,0,0,.45)}
+.subtitle{margin-top:6px;font-size:clamp(16px,4vw,24px);font-weight:700;color:#ffe9a8;text-shadow:0 2px 8px rgba(0,0,0,.55)}
+.btn{border:none;cursor:pointer;font-family:inherit;font-weight:900;color:#fff;background:linear-gradient(180deg,#35c759,#1d9e4b);border-radius:999px;padding:16px 58px;font-size:clamp(24px,6vw,34px);box-shadow:0 7px 0 #14703a,0 14px 28px rgba(0,0,0,.35);margin-top:26px;transition:transform .08s}
+.btn:active{transform:translateY(5px);box-shadow:0 2px 0 #14703a}
+.btn.secondary{background:linear-gradient(180deg,#ffb340,#f28c13);box-shadow:0 7px 0 #b25f06,0 14px 28px rgba(0,0,0,.35);font-size:clamp(19px,5vw,25px);padding:13px 42px}
+.hint{margin-top:24px;color:#fff;font-size:clamp(14px,3.8vw,19px);font-weight:700;line-height:2;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.best{margin-top:12px;color:#ffe9a8;font-weight:900;font-size:clamp(16px,4.4vw,22px);text-shadow:0 2px 8px rgba(0,0,0,.6)}
+#hud{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;align-items:flex-start;padding:calc(10px + env(safe-area-inset-top)) 14px 0;pointer-events:none;direction:ltr}
+.pill{background:rgba(15,25,55,.55);color:#fff;border-radius:999px;padding:7px 18px;font-weight:900;font-size:clamp(18px,5vw,26px);display:flex;align-items:center;gap:9px;backdrop-filter:blur(4px);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.coinicon{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3a6,#ffd23f 55%,#e09a00);border:2px solid #b97a00;display:inline-block}
+#pauseBtn{pointer-events:auto;border:none;cursor:pointer;width:50px;height:50px;border-radius:50%;background:rgba(15,25,55,.55);color:#fff;font-size:20px;font-weight:900;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+#gameover,#paused{background:rgba(10,18,45,.45)}
+.panel{background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(240,248,255,.95));border-radius:28px;padding:30px 38px;box-shadow:0 24px 60px rgba(0,0,0,.45);max-width:min(480px,92vw)}
+.panel h2{font-size:clamp(34px,9vw,52px);font-weight:900;color:#d9531e}
+.statrow{display:flex;justify-content:space-between;gap:40px;font-size:clamp(19px,5vw,25px);font-weight:800;color:#1c3350;margin-top:14px}
+.statrow b{color:#0b6e35}
+#loading{background:linear-gradient(180deg,#87ceeb,#dff4ff);z-index:20}
+#loading .spin{width:64px;height:64px;border-radius:50%;border:8px solid rgba(255,255,255,.5);border-top-color:#f28c13;animation:sp .8s linear infinite;margin-bottom:18px}
+@keyframes sp{to{transform:rotate(360deg)}}
+#loading p{font-size:24px;font-weight:900;color:#1c3350}
+#vignette{position:fixed;inset:0;z-index:5;pointer-events:none;background:radial-gradient(ellipse at center,transparent 58%,rgba(15,25,60,.28) 100%)}
+</style>
+</head>
+<body>
+<div id="game"></div>
+<div id="vignette"></div>
+
+<div id="loading" class="overlay">
+  <div class="spin"></div>
+  <p id="loadText">بارکردن…</p>
+</div>
+
+<div id="hud" class="hidden">
+  <div class="pill"><span class="coinicon"></span><span id="coinVal">0</span></div>
+  <div class="pill"><span id="scoreVal">0</span></div>
+  <button id="pauseBtn" aria-label="وەستان">❚❚</button>
+</div>
+
+<div id="menu" class="overlay hidden">
+  <h1 class="title">ڕاکردنی حەمام</h1>
+  <div class="subtitle">وەشانی وێبی پڕۆژەی Hamam 🚆</div>
+  <div class="best" id="menuBest"></div>
+  <div class="spacer"></div>
+  <button class="btn" id="startBtn">دەستپێبکە ▶</button>
+  <div class="hint">
+    ⬅️ ➡️ گۆڕینی ڕێڕەو &nbsp;•&nbsp; ⬆️ بازدان &nbsp;•&nbsp; ⬇️ خلیسکان<br>
+    لە مۆبایلدا پەنجە بکێشە (swipe) بۆ جووڵەکان
+  </div>
+</div>
+
+<div id="paused" class="overlay hidden">
+  <div class="panel">
+    <h2>وەستاوە</h2>
+    <button class="btn" id="resumeBtn">بەردەوام بە ▶</button><br>
+    <button class="btn secondary" id="restartBtn2">لە سەرەتاوە دەستپێبکەرەوە</button>
+  </div>
+</div>
+
+<div id="gameover" class="overlay hidden">
+  <div class="panel">
+    <h2>یاری تەواو بوو!</h2>
+    <div class="statrow"><span>خاڵ</span><b id="finalScore">0</b></div>
+    <div class="statrow"><span>دراو</span><b id="finalCoins">0</b></div>
+    <div class="statrow"><span>باشترین خاڵ</span><b id="finalBest">0</b></div>
+    <button class="btn" id="restartBtn">دووبارە یاری بکە ↻</button><br>
+    <button class="btn secondary" id="menuBtn">مینیو</button>
+  </div>
+</div>
+
+<script>__GAME_SCRIPT__</script>
+</body>
+</html>
