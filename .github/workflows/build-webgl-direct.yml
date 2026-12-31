@@ -2,9 +2,7 @@ name: Build WebGL (direct)
 on:
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -15,66 +13,36 @@ jobs:
     container:
       image: unityci/editor:ubuntu-2019.4.41f2-webgl-3
     env:
-      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
       UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
       UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
       BUILD_OUTPUT: ${{ github.workspace }}/build/WebGL
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare Unity license
-        run: |
-          if [ -n "$UNITY_LICENSE" ]; then
-            mkdir -p "$HOME/.local/share/unity3d/Unity"
-            printf '%s' "$UNITY_LICENSE" > "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
-            echo "Unity license file installed from UNITY_LICENSE secret"
-          else
-            echo "UNITY_LICENSE secret is empty; falling back to UNITY_EMAIL/UNITY_PASSWORD"
-          fi
       - name: Build WebGL
         run: |
           mkdir -p build
-          if [ -n "$UNITY_LICENSE" ]; then
-            xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit \
-              -projectPath "$GITHUB_WORKSPACE" \
-              -licenseFile "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf" \
-              -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log"
-          else
-            xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit \
-              -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
-              -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log"
-          fi
-          status=$?
-          tail -40 "$GITHUB_WORKSPACE/build.log" || true
-          if [ "$status" -ne 0 ]; then exit "$status"; fi
+          xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log" || (tail -100 "$GITHUB_WORKSPACE/build.log"; exit 1)
+          tail -20 "$GITHUB_WORKSPACE/build.log"
           touch build/WebGL/.nojekyll
           ls -la build/WebGL
-      - name: Failure diagnostics
-        if: failure()
-        run: |
-          grep -iE 'error|exception|license|failed|aborting|crash' "$GITHUB_WORKSPACE/build.log" \
-            | tail -n 12 | cut -c1-300 | while IFS= read -r line; do
-                echo "::error title=WebGL build failure::$line"
-              done
-          tail -n 12 "$GITHUB_WORKSPACE/build.log" | cut -c1-300 | while IFS= read -r line; do
-            echo "::notice title=build.log tail::$line"
-          done
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: build-log
           path: build.log
-      - uses: actions/upload-pages-artifact@v3
-        if: success()
-        with:
-          path: build/WebGL
-  deploy:
-    name: Deploy to GitHub Pages
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Deploy to gh-pages branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp
+          git clone --branch gh-pages --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pages
+          rm -rf pages/Build pages/TemplateData
+          cp -r "$GITHUB_WORKSPACE/build/WebGL/Build" pages/Build
+          cp -r "$GITHUB_WORKSPACE/build/WebGL/TemplateData" pages/TemplateData
+          cd pages
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add Build TemplateData
+          git commit -m "Update WebGL build" || echo "no changes"
+          git push
