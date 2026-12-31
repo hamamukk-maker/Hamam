@@ -1,0 +1,84 @@
+name: Build WebGL (GitHub Pages)
+
+# Manual only: do not run until the Unity license secrets are set
+# (UNITY_LICENSE, UNITY_EMAIL, UNITY_PASSWORD in
+# Settings -> Secrets and variables -> Actions).
+# NOTE: for this workflow to publish, the repository Pages source must
+# be set to "GitHub Actions" (Settings -> Pages -> Build and deployment
+# -> Source: GitHub Actions), not "Deploy from a branch".
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-webgl:
+    name: Build WebGL
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Cache Unity Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-WebGL-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: |
+            Library-WebGL-
+            Library-
+
+      - name: Build WebGL
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: 2019.4.41f2
+          targetPlatform: WebGL
+          buildName: Hamam
+          buildsPath: build
+
+      - name: Prepare Pages output
+        run: |
+          set -euo pipefail
+          echo "== build/ tree (top levels) =="
+          find build -maxdepth 3 | head -100
+          # game-ci outputs to build/WebGL/<buildName> or build/WebGL;
+          # find the folder containing index.html.
+          INDEX=$(find build -name index.html -maxdepth 4 | head -n 1)
+          if [ -z "$INDEX" ]; then
+            echo "::error::No index.html found in WebGL build output."
+            exit 1
+          fi
+          OUT=$(dirname "$INDEX")
+          echo "Pages output folder: $OUT"
+          touch "$OUT/.nojekyll"
+          echo "PAGES_OUT=$OUT" >> "$GITHUB_ENV"
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ env.PAGES_OUT }}
+
+  deploy-pages:
+    name: Deploy to GitHub Pages
+    needs: build-webgl
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
