@@ -50,14 +50,13 @@ jobs:
       - name: Failure diagnostics
         if: failure()
         run: |
-          {
-            echo "## WebGL build failure log (tail)"
-            echo '```'
-            grep -iE 'error|exception|license|failed|aborting|crash' "$GITHUB_WORKSPACE/build.log" | tail -n 60 || true
-            echo '--- last lines ---'
-            tail -n 60 "$GITHUB_WORKSPACE/build.log" || true
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          grep -iE 'error|exception|license|failed|aborting|crash' "$GITHUB_WORKSPACE/build.log" \
+            | tail -n 12 | cut -c1-300 | while IFS= read -r line; do
+                echo "::error title=WebGL build failure::$line"
+              done
+          tail -n 12 "$GITHUB_WORKSPACE/build.log" | cut -c1-300 | while IFS= read -r line; do
+            echo "::notice title=build.log tail::$line"
+          done
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
