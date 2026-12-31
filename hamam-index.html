@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>حەمام</title>
+<link rel="shortcut icon" href="TemplateData/favicon.ico">
+<script src="TemplateData/UnityProgress.js"></script>
+<script src="Build/UnityLoader.js"></script>
+<style>
+  html,body{margin:0;padding:0;background:#111;height:100%;overflow:hidden;font-family:sans-serif}
+  #bar{position:fixed;top:0;left:0;right:0;height:44px;background:#1c1c1e;display:flex;gap:6px;align-items:center;justify-content:center;z-index:10}
+  #bar button{background:#2c2c2e;color:#fff;border:0;border-radius:8px;padding:7px 12px;font-size:14px;cursor:pointer}
+  #bar button.on{background:#0a84ff}
+  #wrap{position:absolute;top:44px;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center}
+  #unityContainer{touch-action:none}
+  canvas{touch-action:none;display:block}
+</style>
+<script>
+  var unityInstance;
+  function setSize(w,h,btn){
+    var c=document.getElementById('unityContainer');
+    var wrap=document.getElementById('wrap');
+    var aw=wrap.clientWidth, ah=wrap.clientHeight;
+    if(!w){ w=aw; h=ah; }
+    var s=Math.min(aw/w, ah/h, 1.6);
+    c.style.width=Math.floor(w*s)+'px';
+    c.style.height=Math.floor(h*s)+'px';
+    var bs=document.querySelectorAll('#bar button');
+    for(var i=0;i<bs.length;i++) bs[i].className='';
+    if(btn) btn.className='on';
+    window.dispatchEvent(new Event('resize'));
+  }
+  window.onload=function(){
+    unityInstance=UnityLoader.instantiate("unityContainer","Build/hamam-webgl-build.json",{onProgress:UnityProgress});
+    setSize(768,1024,document.getElementById('b-ipad'));
+  };
+</script>
+</head>
+<body>
+<div id="bar">
+  <button id="b-phone" onclick="setSize(390,844,this)">مۆبایل</button>
+  <button id="b-ipad" onclick="setSize(768,1024,this)">ئایپاد</button>
+  <button id="b-pc" onclick="setSize(1280,720,this)">کۆمپیوتەر</button>
+  <button onclick="setSize(0,0,this)">پڕی شاشە</button>
+  <button onclick="unityInstance.SetFullscreen(1)">⛶</button>
+</div>
+<div id="wrap"><div id="unityContainer" style="width:768px;height:1024px"></div></div>
+</body>
+</html>
