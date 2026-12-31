@@ -40,6 +40,12 @@ jobs:
           tail -20 "$GITHUB_WORKSPACE/build.log"
           touch build/WebGL/.nojekyll
           ls -la build/WebGL
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/WebGL
