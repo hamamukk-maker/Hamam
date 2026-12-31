@@ -15,18 +15,49 @@ jobs:
     container:
       image: unityci/editor:ubuntu-2019.4.41f2-webgl-3
     env:
+      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
       UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
       UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
       BUILD_OUTPUT: ${{ github.workspace }}/build/WebGL
     steps:
       - uses: actions/checkout@v4
+      - name: Prepare Unity license
+        run: |
+          if [ -n "$UNITY_LICENSE" ]; then
+            mkdir -p "$HOME/.local/share/unity3d/Unity"
+            printf '%s' "$UNITY_LICENSE" > "$HOME/.local/share/unity3d/Unity/Unity_lic.ulf"
+            echo "Unity license file installed from UNITY_LICENSE secret"
+          else
+            echo "UNITY_LICENSE secret is empty; falling back to UNITY_EMAIL/UNITY_PASSWORD"
+          fi
       - name: Build WebGL
         run: |
           mkdir -p build
-          xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log" || (tail -100 "$GITHUB_WORKSPACE/build.log"; exit 1)
-          tail -20 "$GITHUB_WORKSPACE/build.log"
+          if [ -n "$UNITY_LICENSE" ]; then
+            xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit \
+              -projectPath "$GITHUB_WORKSPACE" -executeMethod CIBuild.BuildWebGL \
+              -logFile "$GITHUB_WORKSPACE/build.log"
+          else
+            xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit \
+              -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
+              -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log"
+          fi
+          status=$?
+          tail -40 "$GITHUB_WORKSPACE/build.log" || true
+          if [ "$status" -ne 0 ]; then exit "$status"; fi
           touch build/WebGL/.nojekyll
           ls -la build/WebGL
+      - name: Failure diagnostics
+        if: failure()
+        run: |
+          {
+            echo "## WebGL build failure log (tail)"
+            echo '```'
+            grep -iE 'error|exception|license|failed|aborting|crash' "$GITHUB_WORKSPACE/build.log" | tail -n 60 || true
+            echo '--- last lines ---'
+            tail -n 60 "$GITHUB_WORKSPACE/build.log" || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
@@ -34,6 +65,7 @@ jobs:
           name: build-log
           path: build.log
       - uses: actions/upload-pages-artifact@v3
+        if: success()
         with:
           path: build/WebGL
   deploy:
