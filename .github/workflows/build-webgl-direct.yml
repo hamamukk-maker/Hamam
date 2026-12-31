@@ -36,7 +36,7 @@ jobs:
       - name: Build WebGL
         run: |
           mkdir -p build
-          xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -projectPath "$GITHUB_WORKSPACE" -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log" || (tail -100 "$GITHUB_WORKSPACE/build.log"; exit 1)
+          xvfb-run -a "$UNITY_PATH/Editor/Unity" -batchmode -nographics -quit -projectPath "$GITHUB_WORKSPACE" -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" -executeMethod CIBuild.BuildWebGL -logFile "$GITHUB_WORKSPACE/build.log" || (tail -100 "$GITHUB_WORKSPACE/build.log"; exit 1)
           tail -20 "$GITHUB_WORKSPACE/build.log"
           touch build/WebGL/.nojekyll
           ls -la build/WebGL
