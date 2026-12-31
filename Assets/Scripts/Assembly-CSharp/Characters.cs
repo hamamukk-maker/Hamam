@@ -61,7 +61,7 @@ public class Characters
 			CharacterType.slick,
 			new Model
 			{
-				modelName = "Jake",
+				modelName = "حەمام",
 				characterDescriptionPreBuy = "وەسفی کارەکتەر پێش کڕین.",
 				characterDescriptionPostBuy = "وەسفی کارەکتەر دوای کڕین"
 			}
